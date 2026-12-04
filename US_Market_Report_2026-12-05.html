@@ -1,0 +1,347 @@
+﻿<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><link rel="icon" type="image/png" href="https://woooty69.github.io/report-hub/static/icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>US Market Report 2026-12-05</title>
+<style>
+body{max-width:960px;margin:0 auto;padding:14px;font-family:system-ui,'Malgun Gothic',sans-serif;line-height:1.55;color:#222}
+table{table-layout:fixed;border-collapse:collapse;width:100%;margin:10px 0;font-size:13px}
+th,td{border:1px solid #d0d0d0;padding:4px 6px;vertical-align:top;word-break:break-word;overflow-wrap:break-word}
+th{background:#f4f4f6}
+table:first-of-type th,table:first-of-type td{font-size:15.6px;font-weight:bold}
+table:first-of-type th:nth-child(1),table:first-of-type td:nth-child(1){width:33%}
+table:first-of-type th:nth-child(2),table:first-of-type td:nth-child(2){width:29%}
+table:first-of-type th:nth-child(3),table:first-of-type td:nth-child(3){width:38%}
+table th:nth-child(1),table td:nth-child(1){width:6%}
+table th:nth-child(2),table td:nth-child(2){width:34%}
+table th:nth-child(3),table td:nth-child(3){width:12%}
+table th:nth-child(4),table td:nth-child(4){width:48%}
+/* 2026-12-04 user: macro dashboard table (first header cell = indicator) - wider col 1, narrower col 2 */
+table.dash th:nth-child(1),table.dash td:nth-child(1){width:22%;word-break:keep-all}
+table.dash th:nth-child(2),table.dash td:nth-child(2){width:18%}
+table.dash th:nth-child(3),table.dash td:nth-child(3){width:14%}
+table.dash th:nth-child(4),table.dash td:nth-child(4){width:46%}
+/* 2026-12-04 user: policy D-day board (date|D-day|event|sector|direction) */
+table.pol th:nth-child(1),table.pol td:nth-child(1){width:13%}
+table.pol th:nth-child(2),table.pol td:nth-child(2){width:8%;white-space:nowrap}
+table.pol th:nth-child(3),table.pol td:nth-child(3){width:40%}
+table.pol th:nth-child(4),table.pol td:nth-child(4){width:33%}
+table.pol th:nth-child(5),table.pol td:nth-child(5){width:6%;text-align:center}
+/* 2026-12-04 user: earnings signal (name|EPS|sales|guidance|reaction|signal), schedule (time|event|point) */
+table.earn th:nth-child(1),table.earn td:nth-child(1){width:15%;word-break:keep-all}
+table.earn th:nth-child(2),table.earn td:nth-child(2){width:13%}
+table.earn th:nth-child(3),table.earn td:nth-child(3){width:15%}
+table.earn th:nth-child(4),table.earn td:nth-child(4){width:37%}
+table.earn th:nth-child(5),table.earn td:nth-child(5){width:12%}
+table.earn th:nth-child(6),table.earn td:nth-child(6){width:8%;text-align:center}
+table.sched th:nth-child(1),table.sched td:nth-child(1){width:20%}
+table.sched th:nth-child(2),table.sched td:nth-child(2){width:38%}
+table.sched th:nth-child(3),table.sched td:nth-child(3){width:42%}
+table.wide{table-layout:auto}
+table.wide th,table.wide td{width:auto !important}
+h1{font-size:22px} h2{margin-top:24px;border-top:1px solid #eee;padding-top:14px;font-size:18px}
+blockquote{border-left:4px solid #4a90d9;background:#f6f9fc;margin:10px 0;padding:8px 12px}
+code{background:#f0f0f0;padding:1px 4px;border-radius:3px}
+@media(max-width:600px){
+  body{padding:8px}
+  table{font-size:11.5px;margin:8px 0}
+  th,td{padding:3px 4px}
+  table:first-of-type th,table:first-of-type td{font-size:13.8px}
+  table th:nth-child(1),table td:nth-child(1){width:5%}
+  table th:nth-child(2),table td:nth-child(2){width:30%}
+  table th:nth-child(3),table td:nth-child(3){width:12%}
+  table th:nth-child(4),table td:nth-child(4){width:53%}
+  table.dash th:nth-child(1),table.dash td:nth-child(1){width:24%}
+  table.dash th:nth-child(2),table.dash td:nth-child(2){width:19%}
+  table.dash th:nth-child(3),table.dash td:nth-child(3){width:15%}
+  table.dash th:nth-child(4),table.dash td:nth-child(4){width:42%}
+  table.pol th:nth-child(1),table.pol td:nth-child(1){width:17%}
+  table.pol th:nth-child(2),table.pol td:nth-child(2){width:11%}
+  table.pol th:nth-child(3),table.pol td:nth-child(3){width:36%}
+  table.pol th:nth-child(4),table.pol td:nth-child(4){width:29%}
+  table.pol th:nth-child(5),table.pol td:nth-child(5){width:7%}
+  table.earn th:nth-child(1),table.earn td:nth-child(1){width:17%}
+  table.earn th:nth-child(2),table.earn td:nth-child(2){width:14%}
+  table.earn th:nth-child(3),table.earn td:nth-child(3){width:16%}
+  table.earn th:nth-child(4),table.earn td:nth-child(4){width:30%}
+  table.earn th:nth-child(5),table.earn td:nth-child(5){width:13%}
+  table.earn th:nth-child(6),table.earn td:nth-child(6){width:10%}
+  table.sched th:nth-child(1),table.sched td:nth-child(1){width:22%}
+  table.sched th:nth-child(2),table.sched td:nth-child(2){width:36%}
+  table.sched th:nth-child(3),table.sched td:nth-child(3){width:42%}
+}
+</style></head><body><div id="content">Loading...</div>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script id="md" type="text/markdown">
+# 📈 미국증시 데일리 리포트
+### 2026년 12월 5일(토) 작성 · 기준일: 12월 4일(금) 현지 정규장
+
+## 주요 지수·자산
+
+| 지표 | 종가 / 레벨 | 등락 |
+| --- | --- | --- |
+| 나스닥 종합 | 24,186.78 | **−2.37%** (−586.24, 고가 24,531.22·저가 24,063.13) |
+| S&P 500 | 7,297.07 | **−1.47%** (−108.91, 고가 7,372.14·저가 7,269.20) |
+| 다우존스 | 50,760.79 | **−0.77%** (−396.08, 고가 51,372.54·저가 50,641.45) |
+| 러셀 2000 | 2,772.90 | **−0.21%** (−5.80, 고가 2,791.60·저가 2,766.57) |
+| 필라델피아 반도체(SOX) | 9,362.48 | **−6.40%** (−639.81, 고가 9,539.64·저가 9,278.78) |
+| SK하이닉스 ADR (SKHY) | \$132.32 | **−5.77%** (−\$8.10) |
+| 코스피200 야간선물 | 826.30 (12/4 세션 06:00 확정) | **+1.60%** (+13.00, 시가 813.55·고가 832.60·저가 813.55) |
+| 미국채 2년물 | 4.80% | **−0.08%p** (시장 기준 −5.8bp) |
+| 미국채 10년물 | 5.02% | **−0.07%p** (시장 기준 −6.0bp) |
+| WTI 유가 | \$83.09 | **−1.38%** (전일 기재 \$84.25 대비 / 시장 기준 −1.51%, 1월물·브렌트 2월물 \$91.54) |
+
+*※ 12/4(금) 현지 정규장 종가 기준. 엔비디아 분기보고서(10-Q) 제출 지연 보도와 '오픈AI 매출 목표 미달' 보도가 겹치며 AI 반도체·네오클라우드가 무너졌다. 11월 비농업 고용이 6,000명 감소로 예상(+8만6,000명)을 크게 밑돌았지만 금리 하락도 기술주를 지키지 못했다. S&P500은 7,297.07(−1.47%), 나스닥은 24,186.78(−2.37%), 다우는 50,760.79(−0.77%)로 마감했다. 나스닥100은 26,895.39(−2.59%), SOX는 9,362.48(−6.40%)로 다시 1만 선을 내줬고, 러셀2000은 2,772.90(−0.21%), VIX는 21.81(+18.15%)로 뛰었다. 10년물 금리는 5.02%(−6.0bp)로 내려왔고 WTI는 \$83.09(−1.51%)였다.*
+
+> **오늘의 프레임** — AI 수익성 의심이 반도체를 6% 넘게 끌어내린 기술주 투매 · 고용 −6,000명 쇼크에도 12/9 0.25%p 인상 확률 94%대 유지 · 다음 주 FOMC(12/9)·CPI(12/10)·브로드컴 실적이 관문
+
+---
+
+## 🗓 시장 요약
+
+**① S&P500 7,297.07(−1.47%)·나스닥 24,186.78(−2.37%)·다우 50,760.79(−0.77%) — 반도체發 기술주 투매**
+S&P500은 **7,297.07(−108.91, −1.47%)**, 나스닥은 **24,186.78(−586.24, −2.37%)**, 다우는 **50,760.79(−396.08, −0.77%)**로 내렸다. 나스닥100은 **26,895.39(−715.61, −2.59%)**, 러셀2000은 **2,772.90(−5.80, −0.21%)**였다. 다우는 장 초반 51,372.54까지 오르며 버텼지만 오후 들어 기술주 매도가 번지며 저가 50,641.45까지 밀렸다. 자금은 기술주에서 헬스케어 등 방어주로 옮겨갔고, VIX는 **21.81(+18.15%)**로 다시 20을 넘었다.
+
+**② 반도체 SOX −6.40% — 엔비디아 −7.81%·AMD −8.01%·브로드컴 −7.82%·Arm −10.15%**
+SOX는 **9,362.48(−639.81, −6.40%)**로 전날 상승분(+3.90%)을 모두 반납하고 1만 선 아래로 내려갔다. 엔비디아(NVDA)는 **\$138.81(−7.81%)**, AMD(AMD)는 **\$451.14(−8.01%)**, 브로드컴(AVGO)은 **\$317.18(−7.82%)**, Arm(ARM)은 **\$161.39(−10.15%)**, TSMC ADR(TSM)은 **\$358.41(−4.69%)**, 마이크론(MU)은 **\$727.08(−4.47%)**로 일제히 하락했다. 엔비디아 10-Q 제출 지연 보도에 오픈AI의 연환산 매출이 내부 목표보다 20% 가까이 낮다는 보도가 겹친 영향이다.
+
+**③ 네오클라우드·AI 인프라 급락 — 코어위브 −12.23%·네비우스 −11.49%·오라클 −9.53%**
+오픈AI와 대형 계약을 맺은 AI 인프라주가 가장 크게 흔들렸다. 코어위브(CRWV)는 **\$47.94(−12.23%)**, 네비우스(NBIS)는 **\$101.65(−11.49%)**, 오라클(ORCL)은 **\$97.43(−9.53%)**로 급락했다. 마이크로소프트(MSFT)도 **\$450.00(−3.66%)**로 밀렸다. 반면 실적을 낸 도큐사인(DOCU) **\$88.28(+15.07%)**, 센티넬원(S) **\$31.89(+19.98%)**은 급등했다.
+
+**④ 미국채 — 2년물 4.80%(−5.8bp)·10년물 5.02%(−6.0bp)·30년물 5.37%(−4.5bp)**
+2년물은 **4.80%(−5.8bp)**, 10년물은 **5.02%(−6.0bp)**, 30년물은 **5.37%(−4.5bp)**로 일제히 내렸다. 11월 고용 감소가 금리를 끌어내렸지만 10년물은 5%대를 지켰다.
+
+**⑤ WTI \$83.09(−1.51%)·브렌트 \$91.54(−1.51%) — 이틀 연속 하락, 금은 +0.98%**
+WTI 1월물은 **\$83.09(−\$1.27, −1.51%)**, 브렌트 2월물은 **\$91.54(−\$1.40, −1.51%)**로 마감했다. WTI는 장중 \$81.65까지 밀렸다. 금 근월물은 **\$3,808.00(+0.98%)**로 이틀째 올랐다.
+
+**⑥ 🇰🇷 SK하이닉스 ADR \$132.32(−5.77%)·코스피200 야간선물 826.30(+1.60%, 12/4 세션 06:00 확정)**
+
+SK하이닉스 ADR은 **\$132.32(−\$8.10, −5.77%)**로 하루 만에 다시 밀렸고 장중 저가는 \$128.46(−8.52%)이었다. 코스피200 야간선물은 06:00 확정 종가 826.30으로 주간 종가 813.30 대비 +13.00포인트(+1.60%) 올랐다. 시가 813.55에서 출발해 고가 832.60까지 올랐다. 다만 미국 반도체가 장 후반까지 낙폭을 키운 만큼 12/7(월) 개장 때 SOX −6.40% 충격이 다시 반영될 수 있다.
+
+---
+
+## 1. 업종별 흐름
+
+**상승 업종·종목**
+- **실적 발표 소프트웨어** — 센티넬원(S) +19.98%(\$31.89), 도큐사인(DOCU) +15.07%(\$88.28).
+- **금** — 금 근월물 +0.98%(\$3,808.00).
+- **헬스케어(방어주)** — 기술주에서 빠진 자금이 헬스케어로 옮겨가며 업종 가운데 가장 강했다.
+
+**하락 업종·종목**
+- **반도체** — Arm(ARM) −10.15%(\$161.39), AMD(AMD) −8.01%(\$451.14), 브로드컴(AVGO) −7.82%(\$317.18), 엔비디아(NVDA) −7.81%(\$138.81), SK하이닉스 ADR(SKHY) −5.77%(\$132.32), TSMC ADR(TSM) −4.69%(\$358.41), 마이크론(MU) −4.47%(\$727.08).
+- **AI 클라우드·인프라** — 코어위브(CRWV) −12.23%(\$47.94), 네비우스(NBIS) −11.49%(\$101.65), 오라클(ORCL) −9.53%(\$97.43), 마이크로소프트(MSFT) −3.66%(\$450.00).
+- **전력기기** — GE버노바(GEV) −6.68%(\$785.17), 투자의견 하향.
+
+**시장의 시선** — 하루 만에 'AI 수익성' 질문이 다시 시장을 덮었다. 오픈AI의 연환산 매출이 약 \$500억에서 정체됐다는 보도는 \$7,500억 규모 컴퓨팅 약정을 감당할 수 있느냐는 의문으로 번졌고, 오픈AI 의존도가 높은 네오클라우드와 반도체가 동시에 매도됐다. 엔비디아의 10-Q 지연은 청문회 이후 공시 리스크를 키웠다. 고용 쇼크로 금리가 내려도 기술주가 반등하지 못한 점은 지금 시장의 초점이 금리보다 AI 투자 회수에 있음을 보여준다.
+
+---
+
+## 섹션 2. 이슈 종목 10선 — 언론 최다 보도 순 (등락률 순 아님)
+
+**1. 엔비디아 (NVDA) −7.81% — 3분기 10-Q 제출 기한(12/4) 넘길 듯, 트럼프 "베이브 루스 잃고 싶지 않다"**
+엔비디아는 \$138.81(−\$11.76, −7.81%)로 급락했고 장중 저가는 \$136.51(−9.34%)이었다. 회사가 12월 4일 기한까지 2027 회계연도 3분기 분기보고서(10-Q)를 내지 못할 것이란 보도가 나왔고, 콜레트 크레스 임시 CEO 겸 CFO가 앞서 "제때 낼 것"이라고 했던 만큼 공시 리스크가 부각됐다. 트럼프 대통령은 젠슨 황의 청문회 증언에서 "범죄는 보지 못했다"며 "베이브 루스를 잃고 싶지 않다"고 두둔했지만, 의회는 엔비디아 이사회 소환장까지 검토하고 있다. 주가는 최근 한 달 약 33% 빠졌다.
+
+**2. 오라클 (ORCL) −9.53% — 오픈AI 연환산 매출 \$500억 정체 보도, 내부 목표 20% 가까이 미달**
+오라클은 \$97.43(−\$10.26, −9.53%)로 급락했고 장중 저가는 \$96.66(−10.24%)이었다. 오픈AI가 11월 말 연환산 매출 약 \$500억으로 9월 말과 비슷한 수준에 머물러 4분기 내부 전망보다 20% 가까이 낮다는 보도가 나왔다. 오픈AI의 컴퓨팅 약정은 2030년까지 약 \$7,500억으로 연환산 매출의 15배에 이른다. 오픈AI 데이터센터 공급의 핵심 파트너인 오라클이 이 우려를 가장 직접적으로 받았다.
+
+**3. 코어위브 (CRWV) −12.23% — 오픈AI 계약 최대 \$224억, 수주잔고의 17% 노출 부각**
+코어위브는 \$47.94(−\$6.68, −12.23%)로 급락했고 장중 저가는 \$46.98(−13.99%)이었다. 오픈AI와 맺은 계약은 최대 약 \$224억으로, 9월 말 수주잔고 \$1,325억의 약 16.9%에 해당한다. 3분기 매출은 \$36억6,000만이었지만 순손실 \$7억900만, 이자비용 \$8억4,600만으로 차입 부담이 크다. 오픈AI 매출 정체 보도가 고객 집중 리스크를 다시 부각시켰다.
+
+**4. AMD (AMD) −8.01% — TSMC 애리조나 행사서 "웨이퍼 더 달라", AI 수익성 의심에 급락**
+AMD는 \$451.14(−\$39.29, −8.01%)로 전날 상승분(+7.14%)을 모두 반납했고 장중 저가는 \$441.35(−10.01%)였다. 리사 수 CEO는 TSMC 애리조나 공장 착공식 무대에서 "웨이퍼를 더 달라"고 말하며 애리조나산 최상위 EPYC 서버 CPU를 "수백만 개 출하했다"고 밝혔다. 그러나 오픈AI 매출 정체 보도로 AI 가속기 수요의 지속성에 의문이 커지며 반도체 전반과 함께 밀렸다. 올해 상승률은 여전히 약 110%에 이른다.
+
+**5. 브로드컴 (AVGO) −7.82% — 12/9 4분기 실적 앞두고 AI 반도체 동반 매도**
+브로드컴은 \$317.18(−\$26.90, −7.82%)로 내렸고 장중 저가는 \$312.81(−9.09%)이었다. 12월 9일 장 마감 후 2026 회계연도 4분기 실적을 발표할 예정이라 AI 맞춤형 칩 매출 전망에 시장의 관심이 쏠려 있다. 혹 탄 CEO는 이날 TSMC 애리조나 착공식에 참석했다. 오픈AI 등 대형 AI 고객의 투자 여력에 대한 의문이 커지며 올해 수익률은 약 −8%로 밀렸다.
+
+**6. Arm (ARM) −10.15% — 반도체 매도 최전선, 장중 −11.14%**
+Arm은 \$161.39(−\$18.24, −10.15%)로 반도체 대형주 가운데 가장 크게 빠졌고 장중 저가는 \$159.62(−11.14%)였다. 전날 3.34% 올랐던 상승분을 모두 반납했다. 오픈AI의 연환산 매출이 내부 목표에 약 20% 못 미친다는 보도로 AI 데이터센터 투자 사이클 전반에 대한 의문이 커지자 고평가 반도체 설계주에 매도가 집중됐다. 엔비디아 10-Q 지연 보도도 업종 심리를 짓눌렀다.
+
+**7. 도큐사인 (DOCU) +15.07% — 3분기 매출 \$8억9,690만(+9.6%), 연간 매출·ARR 전망 상향**
+도큐사인은 \$88.28(+\$11.56, +15.07%)로 급등했고 장중 고가는 \$93.34(+21.66%)였다. 3분기 매출은 \$8억9,690만으로 9.6% 늘었고, 2027 회계연도 매출과 연간반복매출(ARR) 전망을 모두 올렸다. 기술주 투매 속에서도 실적과 가이던스가 확실한 소프트웨어에는 매수세가 몰렸다. AI 수익화 기대보다 실제 숫자가 주가를 가른 하루였다.
+
+**8. 센티넬원 (S) +19.98% — 3분기 매출 \$3억1,470만(+22%), 연간 전망 상향·\$3억 자사주 매입**
+센티넬원은 \$31.89(+\$5.31, +19.98%)로 급등했고 장중 고가는 \$32.30(+21.52%)였다. 3분기 매출은 \$3억1,470만으로 22% 늘었고 2027 회계연도 전망을 올렸으며 \$3억 규모 자사주 매입도 발표했다. 전날 정부의 암호화 위협 경고로 보안주가 급등한 흐름이 실적 호재와 맞물렸다. 장 초반 \$29.21에서 출발해 상승폭을 꾸준히 키웠다.
+
+**9. TSMC ADR (TSM) −4.69% — 애리조나 \$1,000억 추가 투자, 총 \$3,650억으로 확대**
+TSMC ADR은 \$358.41(−\$17.64, −4.69%)로 내렸다. TSMC는 애리조나 피닉스 캠퍼스 5공장 착공식에서 \$1,000억 추가 투자를 발표해 현지 투자 규모를 \$3,650억으로 늘렸고, 직접 고용 1만8,000명·간접 2만 명을 예상했다. 웨이저자 CEO는 "고객에게 나눠줄 웨이퍼가 더 없다"고 말했고, 하워드 러트닉 상무장관은 미국 첨단 칩 수요의 40~50%를 미국에서 생산하게 될 것이라고 밝혔다. 다만 반도체 매도세를 피하지는 못했다.
+
+**10. 네비우스 (NBIS) −11.49% — 네오클라우드 동반 급락, 오픈AI 매출 정체 직격탄**
+네비우스는 \$101.65(−\$13.20, −11.49%)로 급락했고 장중 저가는 \$99.50(−13.37%)이었다. 오픈AI의 연환산 매출이 약 \$500억에서 정체돼 4분기 내부 전망을 20% 가까이 밑돈다는 보도에 장 전부터 7% 안팎 밀렸다. AI 연산 수요를 전제로 대규모 차입 투자를 이어온 네오클라우드 사업모델에 대한 의문이 다시 커졌다. 코어위브(−12.23%), 아이렌 등 같은 업종 종목이 동반 급락했다.
+
+---
+
+## 3. 구루·기관 코멘트
+
+**증권사 리포트**
+- **씨티 — 2027년 말 S&P500 목표 8,300 제시.** 현재 7,297.07 대비 약 14% 높은 수준이다.
+- **펀드스트랫 톰 리 — 2027년 S&P500 8,900 전망.** AI 기업의 실적이 예상을 넘어서며 '역사상 가장 큰 걱정의 벽'을 넘을 것이라고 봤다.
+- **경제지표 — 11월 비농업 고용 −6,000명(예상 +8만6,000명), 실업률 4.0%(예상 4.1%), 시간당 임금 +0.2%(예상 +0.3%).** 다음 주 11월 CPI는 FactSet 예상 −0.1%(m/m)다.
+
+**구루·시장 코멘트**
+- **헤더 롱(네이비페더럴크레디트유니언 수석이코노미스트)** — "충격적인 고용보고서다. 최근 몇 달 고용시장이 훨씬 약했음을 보여준다."
+- **토르스텐 슬록(아폴로 수석이코노미스트)** — "다음 주 인상이 더 이상 당연하지 않다. 물가는 인상을, 약한 고용은 인하를 가리켜 연준 내 분열이 깊어질 것이다."
+- **대니얼 뉴먼(퓨추럼그룹 CEO)** — 엔비디아 10-Q 지연은 공시 내용에 상당한 검토가 이뤄지고 있다는 뜻이며 "어떤 설명으로도 좋게 보일 수 없다."
+- **리즈 토머스(SoFi 수석 시장전략가)** — "지난 2년과 같은 방식으로 투자하는 것을 조심해야 한다."
+
+---
+
+## 4. 일정·관전 포인트
+
+| 일시(KST) | 이벤트 | 관전 포인트 |
+| --- | --- | --- |
+| 12/7(월) 장중 | 국내 개장 | 야간선물 826.30(+1.60%)·SOX −6.40%·SK하이닉스 ADR −5.77% 반영 |
+| 12/7~12/11(현지) | 커넥티드카 보안법(H.R. 8730) 하원 본회의 | 중국산 커넥티드카 부품 규제, 국내 자동차·부품 |
+| 12/8(화) 20:00 | 미 11월 NFIB 소기업 낙관지수 | 고용 쇼크 뒤 소기업 체감 확인 |
+| 12/9(수) 03:00 | 미 10년물 국채 입찰 | 10년물 5.02% — 응찰률·해외 수요 |
+| 12/9(수) 새벽 | 룰루레몬·시놉시스 실적(12/8 현지 장 마감 후) | 소비·반도체 설계 소프트웨어 |
+| 12/10(목) 04:00 | FOMC 결과·경제전망(SEP)·워시 의장 회견(12/9 현지) | 0.25%p 인상(3.75~4.00% → 4.00~4.25%) 확률 94%대·0.5%p 약 6%, 점도표 2027년 경로 |
+| 12/10(목) 06:00 | 브로드컴·어도비 실적(12/9 현지 장 마감 후) | AI 맞춤형 칩 매출·가이던스 |
+| 12/10(목) 22:30 | 미 11월 소비자물가(CPI) | FactSet 예상 −0.1%(m/m), 유가 하락 반영 |
+| 12/10(목) 22:30 | 미 주간 신규 실업수당 청구 | 이전 18만1,000건(1969년 이후 최저) |
+| 12/11(금) 03:00 | 미 30년물 국채 입찰 | 30년물 5.37% |
+| 12/11(금) 새벽 | 코스트코·시에나 실적(12/10 현지) | 소비·광통신 장비 |
+| 12/11(금, 현지) | 연방정부 임시예산 시한 | 미처리 시 셧다운 — 항공·여행 수요 |
+| 12/12(토, 현지) | 리튬이온배터리 소비자 기준법(H.R. 973) 서명·거부 기한 | 2차전지 |
+| 12/17(목, 현지) | 러트닉 상무장관 상원 은행위 청문회 | 엔비디아 칩 수출통제, 불출석 시 소환장 |
+
+### 🇰🇷 한국 관전 포인트
+- **지수 — 코스피200 야간선물 826.30(+1.60%).** 주간 종가 813.30 대비 +13.00포인트로 마감했지만 주말을 넘겨 12/7(월) 개장한다. SOX −6.40%와 나스닥 −2.37% 충격이 월요일 국내 반도체 대형주에 그대로 전해질 가능성이 크다.
+- **반도체 — SOX 9,362.48(−6.40%)·SK하이닉스 ADR \$132.32(−5.77%)·마이크론 \$727.08(−4.47%).** 메모리는 엔비디아·AMD(−8%대)보다 낙폭이 작았지만, 오픈AI 매출 정체 보도가 AI 데이터센터 투자 사이클 전체에 대한 의문으로 번진 점은 국내 HBM 밸류체인에 부담이다.
+- **금리·환율 — 미국 10년물 5.02%(−6.0bp)·2년물 4.80%(−5.8bp).** 고용 쇼크로 금리는 내렸지만 12/9 인상 전망은 그대로라 원화 강세 전환을 기대하기는 이르다.
+- **업종 — 전력기기·자동차·2차전지.** GE버노바 −6.68%는 국내 전력기기주 심리에 부담이다. 커넥티드카 보안법 하원 표결(12/7~11 주간)은 국내 자동차·부품에 중국 경쟁 완화 측면이 있고, 12/12 배터리 소비자 기준법 서명 기한은 2차전지 관련 일정이다.
+
+---
+
+## 🏛 매크로·정책 브리핑 — 지표·연준·워싱턴
+
+**📊 매크로 계기판**
+
+| 지표 | 값 | 변화 | 읽는 법 |
+| --- | --- | --- | --- |
+| 미국채 10년물 | 5.02% | −6.0bp | 고용 쇼크로 하락했지만 5% 바닥은 유지 |
+| 미국채 2년물 | 4.80% | −5.8bp | 0.5%p 인상 가능성 축소, 0.25%p 인상은 그대로 |
+| 달러인덱스 | 104.93 | −0.10% | 고용 부진에 소폭 약세 |
+| WTI | \$83.09 | −1.51% | 이틀 연속 하락 — 2027년 공급 과잉 전망 |
+| 금 | \$3,808.00 | +0.98% | 금리 하락·위험회피에 강세 |
+| 비트코인 | \$48,331.45 | −8.40% | 이틀 연속 급락, \$5만 아래로 |
+| VIX | 21.81 | +18.15% | 20 재돌파 — 기술주 투매 |
+
+→ 금리·달러 하락에 금은 오르고 기술주·비트코인은 급락 — 경기 둔화 신호와 AI 수익성 의심이 동시에 위험자산을 누른 '디레버리징형' 하루.
+
+**① 경제지표**
+- **비농업 고용(NFP) — −6,000명 (예상 +8만6,000명·이전 +16만5,000명 → +14만4,000명 수정)**: 9월도 +3,000명으로 5만7,000명 하향 수정돼 3개월 평균이 4만7,000명으로 반토막 났다. 정부 −1만2,000명, 운송·창고 −1만3,000명, 소매 −6,000명, 헬스케어 +1만7,000명, 제조업 +1만3,000명 → 2년물 −5.8bp.
+- **실업률 — 4.0% (예상 4.1%·이전 4.1%)**: 경제활동참가율이 61.8%로 0.1%p 내리며 노동력이 17만8,000명 줄어든 영향이 컸다. 광의 실업률(U-6)은 7.5%로 0.4%p 내렸지만 평균 실업 기간은 27.4주로 2021년 12월 이후 가장 길다.
+- **평균 시간당 임금 m/m — +0.2% (예상 +0.3%·이전 +0.4%)**: 전년 대비 +3.0%로 예상과 같다 → 임금발 물가 압력은 완화.
+- **미시간대 소비심리(예비) — 55.7 (예상 53.4·11월 확정 51.5)**: 예상을 크게 웃돌았다.
+- **미시간대 기대인플레이션(예비) — 1년 3.5% (11월 3.7%)**: 기대인플레이션이 내려 연준의 부담을 덜었다.
+
+**② 연준·금리 경로**
+- CME 페드워치 기준 12/9 FOMC의 0.25%p 인상 확률은 94%를 넘고 0.5%p 인상은 6% 안팎이다. 고용 발표 전 커지던 0.5%p 인상 가능성은 오히려 줄었다. 현재 기준금리는 3.75~4.00%다.
+- 시장 컨센서스는 12월에 이어 2027년 6월까지 0.25%p씩 두 차례 추가 인상이다. 린지 로스너 골드만삭스자산운용 멀티섹터 채권 총괄은 "다음 주 인상 뒤 1월이나 3월 한 번 더"를 예상했고, 토르스텐 슬록 아폴로 수석이코노미스트는 "인상이 더 이상 당연하지 않다"고 맞섰다.
+- 연준은 2027년 금리 결정 회의를 8회에서 7회로 줄인다. 국채 입찰: 최근 3일 노트·본드 입찰 없음, 다음 주 10년물(12/8)·30년물(12/10) 입찰 예정. 연준 공식 발표 없음.
+
+**③ 백악관·행정부**
+- **트럼프 대통령, TSMC 애리조나 5공장 착공식 참석** — TSMC는 \$1,000억 추가 투자로 애리조나 투자를 \$3,650억으로 늘렸다. 하워드 러트닉 상무장관은 미국 첨단 칩 수요의 40~50%를 미국에서 생산하겠다고 밝혔다 → 미국 내 반도체 장비·소재 수요, 국내 장비주 간접 영향.
+- **트럼프 대통령, 젠슨 황 두둔** — "범죄는 보지 못했다", "청문회를 끝내고 일터로 돌려보내야 한다"고 말했다. 케빈 해싯 국가경제위원회(NEC) 위원장은 황 CEO 거취는 엔비디아 이사회가 결정할 일이라고 했다 → 엔비디아 거버넌스 리스크 지속.
+- **트럼프 행정부, 자격 미달 외국인 상업 운전면허 대거 취소** 발표 → 트럭 운송 공급 축소, 물류 운임 변수.
+
+**④ 의회·입법·규제**
+- **상원 은행위원회 엔비디아 조사 확대** — 위원회는 엔비디아 이사회에 대한 소환장 발부를 시사했고, 러트닉 장관이 12/17 청문회에 나오지 않으면 강제 출석시키는 소환장도 승인했다. 1월부터 양원 다수당이 되는 민주당은 행정부와 엔비디아의 관계를 조사하겠다고 밝혔다 → 반도체 수출통제 리스크 장기화.
+- **연방정부 임시예산 시한(12/11)** — 양원이 예산안을 처리하지 못하면 셧다운에 들어간다 → 항공·여행·정부 지출 관련주.
+- **SEC, 프리덤홀딩(FRHC)과 티무르 투를로프 CEO 사기 혐의 제소** — 주가는 장중 26% 급락했다. **CFTC는 예측시장 이벤트 계약 심사 규칙을 확정했다.**
+
+**⑤ 지정학·원자재**
+- WTI는 \$83.09(−1.51%)로 이틀째 내렸다. 2027년 공급 과잉 전망이 호르무즈 긴장을 누르는 모양새이며, 다음 주 CPI 예상(−0.1%)에도 유가 하락이 반영됐다. 금은 \$3,808.00(+0.98%)로 금리 하락의 수혜를 받았다. 인도 중앙은행은 물가 위험에 기준금리를 예상보다 큰 0.5%p 올렸다.
+
+**⑥ 월가의 시선**
+- **OECD** — 세계 성장률 전망을 올리면서도 AI 관련 매도세가 세계 성장을 해칠 수 있다며 "완충 장치가 얇아지고 있다"고 경고했다.
+- **씨티** — 2027년 S&P500 목표 8,300. **펀드스트랫 톰 리**는 8,900을 제시했다.
+- **스티븐 콜라노(인티그레이티드파트너스 CIO)** — 12월·1월 인상 뒤 긴 동결을 예상하며 AI와 비AI 주식을 나눠 담는 바벨 전략을 권했다. 2027년 AI 거래가 흔들리면 연말 인하도 가능하다고 봤다.
+
+**🧭 한 줄 결론**
+- 고용 쇼크에도 인상 전망은 그대로인 반면, 시장의 진짜 질문은 'AI 투자가 돈이 되느냐'로 옮겨갔다. 다음 주 FOMC 점도표(12/9)와 브로드컴 실적(12/9)이 AI·반도체 심리의 방향을 가를 관문이다.
+
+---
+
+## 🗓 정책 D-day 보드 — 미국 정책 → 한국 섹터
+
+| 날짜(미국) | D-day | 이벤트·단계 | 한국 영향 섹터(대표 종목) | 방향 |
+| --- | --- | --- | --- | --- |
+| 12/3 | D+1 | BAAJA(인허가 개혁법) 대통령 서명 완료(공법 119-155) | 전력기기·전선(HD현대일렉트릭·효성중공업·LS ELECTRIC) / 원전(두산에너빌리티) / LNG·강관(세아제강지주) | ▲ |
+| 12/4 | D-day | 미국 관세율표(HTS) 기술 수정 고시 시행 | 통상(대미 수출주 전반) | ◆ |
+| 12/7~12/11 | D-3 | 커넥티드카 보안법(H.R. 8730) 하원 본회의 상정(간이 절차) | 자동차·부품(현대차·기아·현대모비스·HL만도) | ◆ |
+| 12/8 | D-4 | 폴리실리콘 관세 조정용 기업별 온쇼어링 협정 신청 절차 고시 | 태양광(한화솔루션·OCI홀딩스) | ◆ |
+| 12/10 | D-6 | 하원 외교위 동아시아소위 공청회 '중국의 제약 지배' | 바이오·제약(삼성바이오로직스·셀트리온·SK바이오팜) | ▲ |
+| 12/12 | D-8 | 리튬이온배터리 소비자 기준법(H.R. 973) 대통령 서명·거부 기한 | 2차전지(LG에너지솔루션·삼성SDI·에코프로비엠) | ◆ |
+| 12/17 | D-13 | 러트닉 상무장관 상원 은행위 청문회(칩 수출통제) | 반도체(삼성전자·SK하이닉스) | ◆ |
+| 2027-01-05 | D-32 | USTR 301조 '구조적 과잉생산' 14개국(한국 포함) 공청회 신청 마감 | 통상(자동차·철강·반도체 등 대미 수출주) | ▼ |
+
+**🔔 새 단계**
+- BAAJA가 공법 119-155로 확정됐다 → 전력기기·전선·원전·LNG 강관(서명일 효과는 제한적).
+- 폴리실리콘·파생제품 관세 조정을 위한 기업별 온쇼어링 협정 신청 절차가 관보 사전공개(12/8 게재)에 올랐다 → 태양광.
+- 캘리포니아 비도로 엔진 배출 기준을 무효화하는 상원 결의안(S.J.Res. 209)은 절차표결 통과 뒤 무기한 연기됐다 → 조선(영향 소멸).
+
+**📌 대응 메모** — 2018~2026년 34개 사례 검증에서 한국 섹터 반응은 법안 첫 공식 문서·본회의 표결 단계에서 컸고 서명일 반응은 미미했다(신호 다음 날 진입 시 20거래일 평균 +4.5%, 적중 71%). 다음 주 커넥티드카 보안법 하원 표결이 이 패턴에 해당하는 일정이다. 투자 권유 아님.
+
+---
+
+## 2-1. 실적 신호등
+
+| 종목 | EPS 실제/예상 | 매출 실제/예상 | 가이던스(다음 분기·연간) | 주가 반응 | 신호 |
+| --- | --- | --- | --- | --- | --- |
+| 센티넬원(S) | 확인 불가 | \$3억1,470만(+22%) / 확인 불가 | 2027 회계연도 전망 상향, \$3억 자사주 매입 | +19.98% | 🟢 |
+| 도큐사인(DOCU) | 확인 불가 | \$8억9,690만(+9.6%) / 확인 불가 | 2027 회계연도 매출·ARR 전망 상향 | +15.07% | 🟢 |
+| 유아이패스(PATH) | 확인 불가 | 확인 불가 | CFO가 "점점 더 역동적인 거시 환경"을 언급하며 보수적 전망 | −8.50% | 🔴 |
+
+→ 기술주 투매 속에서도 가이던스를 올린 소프트웨어는 두 자릿수 급등했고, 거시 불확실성을 언급한 유아이패스는 장중 −12.01%까지 밀렸다 — AI 기대보다 '확인된 숫자'에 돈이 몰린 하루.
+
+<!-- mkt-block -->
+
+**시장 체력·수급 (자동 계산)**
+
+| | 지표 | 판단 | 값·근거 |
+|---|---|---|---|
+| 🇺🇸 | 미국 시장 체력 | **보통** | 49/100 (5일 +27) (CNN 공포·탐욕 7요소 복제 + VIX 기간구조·CFTC) · 12-04 |
+| 🌏 | 이머징 외국인 자금 | **보통** | 종합 z -0.3 · 한국 +0.5 · 대만 -1.1 · 브라질 -1.1 · 12-04 (추세추종 성격) |
+| 📅 | 최근 거래일 장세 | **강한 하락** | 코스피 -5.0% (5일 +6.6%) · 상승 405·하락 2,026종목 · 외국인 현물(코스피) -10,103억 · 5일 +45,749억 · 외국인 선물 +6,451계약 · 5일 +1,360 · 12-04 |
+| 🇰🇷 | 한국 시장 체력 | **보통** | 51/100 (5일 +24) · 12-04 |
+|  | 외국인 코스피200 선물 | **중립** | 5일 +1,360계약 · 20일 +14,783 · 미결제 5일 -7.2% · 12-04 (같은 날 지수와 함께 움직이는 동행 지표) |
+|  | 개인 자금 심리 | **공포** | 32/100 (예탁금·CMA·주식형 펀드·신용·해외파생) · 12-03 |
+|  | 실탄 반등 지표 | **낮음** | 63/200 = 대기자금 백분위 13 + (100 − 장기 체력 49) · 12-03 (높을수록 이후 60일 코스피에 우호적 — 2023~ 검증 통과, 근거 중간) |
+| 🧭 | 장세 판정 v0.2 | **박스·변동성 보통** | 선물 무포지션 · 옵션: 위클리 아이언콘도르 후보(IV>RV 확인, 날개 필수) · 12-03 |
+
+*점수는 판단을 돕는 계기판(지표별 3년 백분위 평균, 0=매우약함~100=매우강함)이며 단독 매매 신호가 아님. 시장 체력은 125일 추세·200일선·52주 신고/신저가·20일 등락 같은 중장기 지표라 하루 이틀 급반등에는 천천히 따라옴 — 그날 흐름은 맨 윗줄. 자세히: 주도주 대시보드 ⑭ 장세 지표.*
+
+<!-- /mkt-block -->
+
+
+---
+
+## 5. 출처
+
+**시장 마감·매크로·종목**
+- [CNBC — Jobs market hits the brakes with 'shocking' 6,000 drop in November](https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html)
+- [CNBC — 10-year Treasury yield slides after unexpected November decline in jobs](https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html)
+- [CNBC — Next week's Fed meeting, inflation data could be the year's last major catalysts](https://www.cnbc.com/2026/12/04/stock-market-next-week-outlook-for-dec-7-11-2026.html)
+- [CNBC — Trump says he 'saw nothing criminal' in Huang's testimony](https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html)
+- [CNBC — TSMC adds \$100 billion to Arizona chipmaking buildout](https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html)
+- [CNBC — Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness](https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html)
+- [CNBC — OECD warns AI sell-off could hamper global growth](https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html)
+- [CNBC — CFTC finalizes rules for reviewing prediction-market event contracts](https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html)
+- [CNBC — Potential government shutdown could derail holiday travel](https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html)
+- [CNBC — India's central bank hikes rates by 50 basis points](https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html)
+- [StockTitan — Stock Market Today Live, December 4, 2026: Chip Stocks Lead the Market Lower](https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026)
+- [24/7 Wall St. — NVIDIA Just Tumbled 8% on Another Filing Delay](https://247wallst.com/investing/2026/12/04/there-is-no-situation-or-explanation-that-will-make-this-look-good-or-normal-says-futurums-daniel-newman-nvidia-just-tumbled-8-on-another-filing-delay/)
+- [The Motley Fool — Stock Market Midday, Dec. 4: Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off](https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/)
+- [Chip Dispatch — CoreWeave Falls 12% on \$22.4B OpenAI Revenue Exposure](https://chipdispatch.com/articles/coreweave-falls-12-as-openai-revenue-report-flags-22-4-billion-exposure)
+- [White House — Trump Administration Purges Unqualified Truck Drivers](https://www.whitehouse.gov/releases/2026/12/trump-administration-purges-tens-of-thousands-of-unqualified-illegal-alien-truck-drivers-from-americas-highways/)
+- 데이터: 미국 지수는 PC 조회 스크립트(idx_close.py, 네이버 증권·야후 파이낸스 교차확인, 12-05 06:21 확인) 값 — S&P500 7,297.07(−108.91, −1.47%), 나스닥 24,186.78(−586.24, −2.37%), 다우 50,760.79(−396.08, −0.77%), 나스닥100 26,895.39(−2.59%), SOX 9,362.48(−6.40%), VIX 21.81(+18.15%, 단일 소스), 러셀2000 2,772.90(−0.21%, 단일 소스). 금리·유가는 rate_close.py(12-05 06:21 확인) 값 — 2년물 4.80%(−5.8bp, CNBC 단일 소스)·10년물 5.02%(−6.0bp)·30년물 5.37%(−4.5bp)는 CNBC·야후 교차확인, 표의 %p 등락은 직전 평일 리포트 기재치(2년물 4.88%, 10년물 5.09%) 대비. WTI 1월물 \$83.09(−1.51%, 12-21 만기)와 브렌트 2월물 \$91.54(−1.51%, 12-30 만기)는 CNBC·야후 개별 계약 교차확인이며, 표의 WTI 등락은 직전 평일 기재 \$84.25 대비 −1.38%. 달러인덱스·금·비트코인은 us_macro.py(야후) 참고값. 종목 종가는 us_close.py(네이버 증권 1순위·야후 교차확인, 12-05 06:3x 확인, 오라클은 네이버 값)이다. 코스피200 야간선물은 k200_night.py(LS) 값이다. 정책 일정은 policy_watch.py(congress.gov·연방관보·USTR) 기준이다. 경제지표·기업 발표·발언은 언론 보도 기준이다. 직전 종가 체인 `US_Market_Report_2026-12-04.md`.
+
+---
+
+*본 리포트는 공개된 시장 데이터와 언론 보도를 정리한 정보 제공 목적의 자료이며, 특정 종목의 매수·매도를 권유하지 않습니다. 투자 판단과 책임은 투자자 본인에게 있습니다.*
+
+<!-- night-close-patched -->
+
+</script>
+<script>document.getElementById('content').innerHTML=marked.parse(document.getElementById('md').textContent.replace(/(^|[^~\\])~(?!~)/g,'$1\\~'));
+document.querySelectorAll('#content table').forEach(function(t){var h=t.querySelector('tr');if(!h)return;var c0=h.cells[0].textContent,n=h.cells.length;if(/^\s*\uC9C0\uD45C\s*$/.test(c0)&&n==4){t.className='dash';}else if(/^\s*\uB0A0\uC9DC/.test(c0)&&n==5){t.className='pol';[].forEach.call(t.rows,function(r){r.cells[0].innerHTML=r.cells[0].innerHTML.replace(/~/g,'~<wbr>');});}else if(/^\s*\uC885\uBAA9/.test(c0)&&n==6){t.className='earn';}else if(/^\s*(\uC77C\uC2DC|\uB0A0\uC9DC)/.test(c0)&&n==3){t.className='sched';}else if(n>=5){t.className='wide';}});</script>
+</body></html>
