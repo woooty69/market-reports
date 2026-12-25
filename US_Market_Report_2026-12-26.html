@@ -1,0 +1,224 @@
+﻿<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><link rel="icon" type="image/png" href="https://woooty69.github.io/report-hub/static/icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>US Market Report 2026-12-26</title>
+<style>
+body{max-width:960px;margin:0 auto;padding:14px;font-family:system-ui,'Malgun Gothic',sans-serif;line-height:1.55;color:#222}
+table{table-layout:fixed;border-collapse:collapse;width:100%;margin:10px 0;font-size:13px}
+th,td{border:1px solid #d0d0d0;padding:4px 6px;vertical-align:top;word-break:break-word;overflow-wrap:break-word}
+th{background:#f4f4f6}
+table:first-of-type th,table:first-of-type td{font-size:15.6px;font-weight:bold}
+table:first-of-type th:nth-child(1),table:first-of-type td:nth-child(1){width:33%}
+table:first-of-type th:nth-child(2),table:first-of-type td:nth-child(2){width:29%}
+table:first-of-type th:nth-child(3),table:first-of-type td:nth-child(3){width:38%}
+table th:nth-child(1),table td:nth-child(1){width:6%}
+table th:nth-child(2),table td:nth-child(2){width:34%}
+table th:nth-child(3),table td:nth-child(3){width:12%}
+table th:nth-child(4),table td:nth-child(4){width:48%}
+/* 2026-12-04 user: macro dashboard table (first header cell = indicator) - wider col 1, narrower col 2 */
+table.dash th:nth-child(1),table.dash td:nth-child(1){width:22%;word-break:keep-all}
+table.dash th:nth-child(2),table.dash td:nth-child(2){width:18%}
+table.dash th:nth-child(3),table.dash td:nth-child(3){width:14%}
+table.dash th:nth-child(4),table.dash td:nth-child(4){width:46%}
+/* 2026-12-04 user: policy D-day board (date|D-day|event|sector|direction) */
+table.pol th:nth-child(1),table.pol td:nth-child(1){width:13%}
+table.pol th:nth-child(2),table.pol td:nth-child(2){width:8%;white-space:nowrap}
+table.pol th:nth-child(3),table.pol td:nth-child(3){width:40%}
+table.pol th:nth-child(4),table.pol td:nth-child(4){width:33%}
+table.pol th:nth-child(5),table.pol td:nth-child(5){width:6%;text-align:center}
+/* 2026-12-04 user: earnings signal (name|EPS|sales|guidance|reaction|signal), schedule (time|event|point) */
+table.earn th:nth-child(1),table.earn td:nth-child(1){width:15%;word-break:keep-all}
+table.earn th:nth-child(2),table.earn td:nth-child(2){width:13%}
+table.earn th:nth-child(3),table.earn td:nth-child(3){width:15%}
+table.earn th:nth-child(4),table.earn td:nth-child(4){width:37%}
+table.earn th:nth-child(5),table.earn td:nth-child(5){width:12%}
+table.earn th:nth-child(6),table.earn td:nth-child(6){width:8%;text-align:center}
+table.sched th:nth-child(1),table.sched td:nth-child(1){width:20%}
+table.sched th:nth-child(2),table.sched td:nth-child(2){width:38%}
+table.sched th:nth-child(3),table.sched td:nth-child(3){width:42%}
+table.wide{table-layout:auto}
+table.wide th,table.wide td{width:auto !important}
+h1{font-size:22px} h2{margin-top:24px;border-top:1px solid #eee;padding-top:14px;font-size:18px}
+/* 2026-12-15 user: titles and lead bold (section-like) text in readable blue */
+#content h1,#content h2{color:#1e40af}#content strong.lead.num{color:#6d28d9}#content h3,#content h4,#content strong.lead.sub{color:#047857}#content strong.lead.key{color:#c2410c}
+blockquote{border-left:4px solid #4a90d9;background:#f6f9fc;margin:10px 0;padding:8px 12px}
+code{background:#f0f0f0;padding:1px 4px;border-radius:3px}
+@media(max-width:600px){
+  body{padding:8px}
+  table{font-size:11.5px;margin:8px 0}
+  th,td{padding:3px 4px}
+  table:first-of-type th,table:first-of-type td{font-size:13.8px}
+  table th:nth-child(1),table td:nth-child(1){width:5%}
+  table th:nth-child(2),table td:nth-child(2){width:30%}
+  table th:nth-child(3),table td:nth-child(3){width:12%}
+  table th:nth-child(4),table td:nth-child(4){width:53%}
+  table.dash th:nth-child(1),table.dash td:nth-child(1){width:24%}
+  table.dash th:nth-child(2),table.dash td:nth-child(2){width:19%}
+  table.dash th:nth-child(3),table.dash td:nth-child(3){width:15%}
+  table.dash th:nth-child(4),table.dash td:nth-child(4){width:42%}
+  table.pol th:nth-child(1),table.pol td:nth-child(1){width:17%}
+  table.pol th:nth-child(2),table.pol td:nth-child(2){width:11%}
+  table.pol th:nth-child(3),table.pol td:nth-child(3){width:36%}
+  table.pol th:nth-child(4),table.pol td:nth-child(4){width:29%}
+  table.pol th:nth-child(5),table.pol td:nth-child(5){width:7%}
+  table.earn th:nth-child(1),table.earn td:nth-child(1){width:17%}
+  table.earn th:nth-child(2),table.earn td:nth-child(2){width:14%}
+  table.earn th:nth-child(3),table.earn td:nth-child(3){width:16%}
+  table.earn th:nth-child(4),table.earn td:nth-child(4){width:30%}
+  table.earn th:nth-child(5),table.earn td:nth-child(5){width:13%}
+  table.earn th:nth-child(6),table.earn td:nth-child(6){width:10%}
+  table.sched th:nth-child(1),table.sched td:nth-child(1){width:22%}
+  table.sched th:nth-child(2),table.sched td:nth-child(2){width:36%}
+  table.sched th:nth-child(3),table.sched td:nth-child(3){width:42%}
+}
+</style></head><body><div id="content">Loading...</div>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script id="md" type="text/markdown">
+# 📈 글로벌 마켓 브리핑 · 미국 성탄절 휴장
+### 2026년 12월 26일(토) 작성 · **미 증시 12/25(금) 성탄절 휴장** · 직전 미 세션: 12월 24일(목, 조기 폐장) · 다음 세션: 12월 28일(월, 현지)
+
+## 마감 시세
+
+| 지표 | 종가 / 레벨 | 등락 | 비고 |
+| --- | --- | --- | --- |
+| 나스닥 종합 | 25,187.15 | **+0.63%** (+158.19, 고가 25,258.41·저가 25,108.72) | 12/24 종가 유지(휴장) |
+| S&P 500 | 7,430.93 | **+0.71%** (+52.49, 고가 7,436.59·저가 7,393.87) | 12/24 종가 유지(휴장) |
+| 다우존스 | 50,539.15 | **+0.86%** (+432.69, 고가 50,554.51·저가 50,223.47) | 12/24 종가 유지(휴장) |
+| 러셀 2000 | 2,701.40 | **+0.47%** (+12.62, 고가 2,709.38·저가 2,693.39) | 12/24 종가 유지(휴장) |
+| 필라델피아 반도체(SOX) | 9,743.25 | **−0.90%** (−88.01, 고가 9,875.96·저가 9,678.94) | 12/24 종가 유지(휴장) |
+| VIX | 14.82 | **−5.48%** (−0.86) | 12/24 종가 유지(휴장) |
+| SK하이닉스 ADR (SKHY) | \$124.43 | **−2.40%** (−\$3.06) | 12/24 종가 유지(휴장) |
+| 코스피200 야간선물 | 795.00 (12/24 세션 06:00 확정) | **−0.22%** (−1.75, 시가 798.55·고가 803.50·저가 793.70) | 12/25 국내 휴장으로 신규 세션 없음 |
+| 미국채 2년물 | 4.85% | **+0.00%p** (시장 기준 −1.0bp) | 12/24 재무부 고시 유지(휴장) |
+| 미국채 10년물 | 5.04% | **+0.00%p** (시장 기준 +1.0bp) | 12/24 재무부 고시 유지(휴장) |
+| WTI 유가 | \$80.63 | **+0.00%** (전일 기재 \$80.63 대비 / 시장 기준 2월물 −0.81%, 브렌트 2월물 \$90.65) | 12/24 정산가 유지 |
+
+*※ 미국 주식·채권 시장은 **12/25(금) 성탄절로 휴장**했고, 주말을 지나 **12/28(월) 정규 시간 거래가 재개**된다. 그래서 오늘 표는 12/24(목) 조기 폐장 세션의 종가 그대로다. 국내 증시도 12/25 성탄절로 쉬어 코스피200 야간선물의 새 세션은 없었다. 12/24 세션에서 S&P500은 7,430.93(+0.71%)으로 11월 13일 이후 최고 종가를 기록했고, SOX만 9,743.25(−0.90%)로 역행했다. 다음 주는 12/31(목)까지 4거래일, 1/1(금) 신정 휴장이다.*
+
+> **오늘의 프레임** — 성탄절 휴장으로 미국 신규 세션 없음 · 연휴 사이 워싱턴은 조용했지만 반도체 법안 3건의 서명 기한(12/30·1/1·1/2)이 다가옴 · 12/28 재개장과 12/30 FOMC 의사록이 관문
+
+---
+
+## 🗓 오늘의 요약
+
+**① 미국은 3일 연휴 — 12/24 반나절 장 종가가 그대로, 12/28(월) 정상 개장**
+뉴욕증권거래소와 나스닥은 12/25(금) 성탄절로 문을 닫았고, 채권 시장도 함께 쉬었다. 12/24(목) 세션은 주식 13:00·채권 14:00 조기 마감이었다. S&P500 **7,430.93(+52.49, +0.71%)**, 나스닥 **25,187.15(+158.19, +0.63%)**, 다우 **50,539.15(+432.69, +0.86%)**, 러셀2000 **2,701.40(+12.62, +0.47%)**로, S&P500은 이번 주 +1.8%, 12월 +1.2%를 기록 중이다. 나스닥100은 **28,003.51(+0.50%)**, VIX는 **14.82(−5.48%)**로 9월 22일 이후 최저다.
+
+**② 반도체만 약했던 산타 랠리 첫날 — SOX −0.90%, SK하이닉스 ADR −2.40%**
+트럼프 대통령이 수출통제현대화법(S. 6088)에 "서명하겠다"고 밝힌 뒤 SOX는 장중 9,875.96에서 9,678.94까지 밀려 **9,743.25(−0.90%)**로 끝났다. SK하이닉스 ADR은 **\$124.43(−\$3.06, −2.40%)**였다. 미국이 쉬는 동안 이 약세를 되돌릴 기회가 없었기 때문에, 이 값은 12/28(월) 국내 개장에 그대로 반영될 가능성이 크다.
+
+**③ 국내도 성탄절 휴장 — 야간선물 795.00(−0.22%)이 마지막 신호**
+코스피200 야간선물은 12/24 세션 06:00 확정 종가 **795.00**으로 주간 종가 796.75 대비 **−1.75포인트(−0.22%)**였다. 시가 798.55, 고가 803.50, 저가 793.70이다. 12/25 국내 시장이 쉬어 야간 세션도 열리지 않았고, 다음 야간선물 세션은 12/28(월) 주간장 뒤에 열린다.
+
+**④ 매크로 계기판은 휴장 직전 수준 — 10년물 5.04%, 달러인덱스 106.06**
+미국채 10년물은 **5.04%(+1.0bp)**, 2년물은 **4.85%(−1.0bp)**, 30년물은 **5.43%**로 휴장에 들어갔다. WTI 2월물은 **\$80.63(−0.81%)**, 브렌트 2월물은 **\$90.65**다. 24시간 거래되는 자산은 연휴에도 움직였다. 한국 시각 26일 06:21 기준 달러인덱스는 **106.06(−0.29%)**, 금 근월물은 **\$3,646.70(+0.78%)**, 비트코인은 **\$49,451.51(+0.54%)**이다.
+
+**⑤ 워싱턴 — 성탄절에는 새 조치 없음, 반도체 법안 서명 기한은 그대로 진행**
+25일 백악관은 워싱턴의 델라웨어강 도하 250주년 대통령 메시지만 냈고, 행정명령·관세 발표는 없었다. 다만 대통령 책상 위 법안의 기한은 연휴에도 흘러간다. 반도체 공급망 보안법(H.R. 2480)과 캘리포니아 비도로 엔진·선박 배출규정 무효 결의(H.J.Res. 210)는 **12/30**, 수출통제현대화법(S. 6088)은 **1/1**, 커넥티드카 보안법(H.R. 8730)과 반도체 장비 품질보호법(H.R. 6207)은 **1/2**이 서명·거부 기한이다.
+
+**⑥ 연휴 중 나온 정책·원자재 기사 — UAE의 트럼프 일가 가상자산 은행 지분 포기, 구리 투자 공백 3,320억 달러**
+'스파이 셰이크'로 불리는 UAE 왕족 측이 트럼프 일가의 월드리버티파이낸셜이 추진하는 가상자산 은행 지분 **49%**를 내려놓기로 했다는 보도가 나왔다. 민주당이 UAE의 투자와 이후 미국 정책의 관계를 조사하려는 가운데 나온 결정이다. 구리는 12월 중순 1년 최저가를 찍었지만, 2050년까지 예상 공급 부족을 메우려면 신규 광산 투자가 **3,320억 달러** 필요하다는 분석이 나왔다.
+
+---
+
+## 📰 섹션 1. 휴장 중 쌓인 재료
+
+**수출통제현대화법(S. 6088) — 1/1 기한, 서명 예고 상태로 해를 넘긴다**
+양원을 만장일치로 통과한 이 법은 12/21 대통령에게 송부돼 **1/1**이 서명·거부 기한이다. 법에는 최상위 AI 칩의 중국 판매 차단, 핵심 반도체 장비 대중 판매 제한, 동맹국에 같은 수준의 통제를 요구하는 MATCH 조항이 묶여 있다. MATCH 조항은 동맹국과 협의할 시간 **150일**에 **90일** 유예까지 둘 수 있어, 핵심 제한은 2027년 말에야 적용될 수 있다는 분석이 있다. 트럼프 대통령은 23일 "대규모 무역전쟁을 일으킬 수 있다"고 했다가 24일 서명하겠다고 밝혔다. 일본 도쿄일렉트론 등 장비주가 22~23일 약했던 것도 이 조항 때문이다.
+
+**연말 국채 입찰 — 20년물 재입찰 5.440%, 해외 수요는 늘었다**
+이번 주 발행분 20년물(잔존 19년 11개월) 재입찰은 낙찰금리 **5.440%**, 응찰률 **2.80배**, 해외(간접) 비중 **61.2%**였다. 직전 같은 만기(낙찰 5.420%·응찰 2.57배·간접 52.1%)보다 금리는 2bp 높았지만 수요는 더 강했다. 5년 TIPS(잔존 4년 10개월)는 **2.712%**, 응찰률 **2.62배**, 간접 **71.9%**였다. 10년물이 5%대에 머무는 가운데 장기물 수요가 무너지지 않았다는 점은 연초 금리 부담을 덜어 주는 재료다.
+
+**국방수권법(NDAA) FY2027 — 상원 절차표결 무산, 해를 넘길 가능성**
+상원판 국방수권법(S. 4784)은 12/20 토론 종결 표결이 **56 대 42**로 60표에 못 미쳐 본회의 상정이 무산됐다. 하원판(H.R. 11244)도 12/16 간이 절차 표결에서 **205 대 216**으로 부결됐다. 방산 예산 확정이 1월 이후로 밀리는 흐름이다.
+
+**중동 — 이스라엘 새 총리, 미 민주당 지도부와 관계 재설정**
+가디 아이젠코트 이스라엘 신임 총리가 25일 하킴 제프리스 하원 민주당 대표, 척 슈머 상원 민주당 대표와 통화했다. 유가에 직접 영향을 주는 사건은 아니지만, 호르무즈·이란 변수가 남아 있는 가운데 이스라엘 정부의 대미 외교가 바뀌는 신호다. WTI는 2월물 기준 \$80선에서 연휴를 맞았다.
+
+---
+
+## 🌍 섹션 2. 다음 주 시장 지도 (12/28~1/1)
+
+| 시장 | 상태 | 관전 포인트 |
+| --- | --- | --- |
+| **미국 주식** | 12/28(월)~12/31(목) 정규 거래, 1/1(금) 휴장 | 산타 랠리 구간(12/24~1/5) 이어질지, 반도체 법안 서명 뒤 SOX 반응 |
+| 미국 채권 | 12/31 정상, 1/1 휴장 | 10년물 5%대 유지 여부, FOMC 의사록 |
+| 한국 | 12/28(월) 개장 | SK하이닉스 ADR −2.40%·SOX −0.90%를 반영할 첫날 |
+| 원유 | 정상 거래 | WTI \$80선, 브렌트 2월물 12/30 만기 |
+
+**연준·금리** — 다음 관문은 12월 FOMC 의사록이다. 12월 회의에서 나온 1월 추가 인상 논의의 강도가 확인 대상이다. 지표는 연말이라 얇다. 주간 신규 실업수당 청구(12/31)와 시카고 PMI가 사실상 전부이고, 큰 지표는 1/8 12월 고용보고서다.
+
+**🇰🇷 한국 관전 포인트**
+- **반도체 — 12/28 개장 때 미국 반도체 약세 반영.** 미국 증시는 오르고 SOX만 −0.90%, SK하이닉스 ADR −2.40%였다. 야간선물 795.00(−0.22%)도 반도체 약세를 담고 있다. 수출통제법 서명이 확정되면 장비 통제 조항이 걸린 한미반도체 등 장비주가 민감하다.
+- **조선 — H.J.Res. 210 12/30 기한.** 캘리포니아 선박·비도로 엔진 배출규정을 무효로 하는 결의다. 서명되면 미국 내 선박 규제 부담이 줄어든다는 해석이 가능하지만 직접 영향은 크지 않다.
+- **자동차 — H.R. 8730 커넥티드카 보안법 1/2 기한.** 커넥티드카 보안 기준을 다루는 법으로, 현대차·기아·현대모비스의 미국 판매 차량 공급망 점검 이슈다.
+- **통상 — 1/5 USTR 301조 공청회 신청 마감(한국 포함 14개국).** 대미 수출주 전반의 연초 변수다.
+
+---
+
+## 📅 섹션 3. 남은 일정
+
+| 날짜(현지) | 일정 | 비고 |
+| --- | --- | --- |
+| ~~12/25(금)~~ | ~~미국·국내 증시 성탄절 휴장~~ | ✅ 완료 — 신규 세션 없음 |
+| **12/28(월)** | **미국 증시 정규 거래 재개**·국내 증시 개장 | 미 11월 상품수지 속보(이전 −1,495억 달러) |
+| 12/28~12/30 | S&P 케이스-실러 주택가격지수(10월) | 이전 전월비 −0.5%·전년비 +2.6% |
+| 12/29(화) | 배터리 232조 조사 의견 기간 연장 고시 게재 예정 | 2차전지 |
+| **12/30(수)** | **H.R. 2480(반도체 공급망 보안법)·H.J.Res. 210 서명·거부 기한** | 반도체, 조선 |
+| **12/30(수) 예상** | **12월 FOMC 의사록** | 1월 추가 인상 논의 강도 |
+| 12/31(목) | 주간 신규 실업수당 청구·시카고 PMI | 정상 거래, 연말 마지막 세션 |
+| **1/1(금)** | **신정 휴장 · S. 6088 수출통제현대화법 서명·거부 기한** | 반도체 장비·AI 칩 |
+| 1/2(토) | H.R. 8730(커넥티드카 보안법)·H.R. 6207(반도체 장비 품질보호법) 서명·거부 기한 | 자동차·부품, 반도체 |
+| 1/5(화) | USTR 301조 공청회 신청 마감(한국 포함 14개국) | 대미 수출주 전반 |
+| 1/6(수) | 배터리 232조 국가안보 조사 의견 마감 | 2차전지 |
+| **1/8(금)** | **미 12월 고용보고서** | 새해 첫 핵심 지표 |
+
+<!-- mkt-block -->
+
+**시장 체력·수급 (자동 계산)**
+
+| | 지표 | 판단 | 값·근거 |
+|---|---|---|---|
+| 🇺🇸 | 미국 시장 체력 | **강함** | 73/100 (5일 +48) (CNN 공포·탐욕 7요소 복제 + VIX 기간구조·CFTC) · 12-24 |
+| 🌏 | 이머징 외국인 자금 | **보통** | 종합 z +0.0 · 한국 -0.7 · 대만 +0.3 · 브라질 -5.4 · 인도 +0.5 · 12-24 (추세추종 성격) |
+| 📅 | 최근 거래일 장세 | **혼조** | 코스피 +0.4% (5일 +1.8%) · 상승 1,024·하락 1,335종목 · 외국인 현물(코스피) -3,987억 · 5일 -22,456억 · 외국인 선물 +637계약 · 5일 +3,098 · 12-24 |
+| 🇰🇷 | 한국 시장 체력 | **보통** | 51/100 (5일 +6) · 12-24 |
+|  | 외국인 코스피200 선물 | **중립** | 5일 +3,098계약 · 20일 +3,214 · 미결제 5일 +1.3% · 12-24 (같은 날 지수와 함께 움직이는 동행 지표) |
+|  | 개인 자금 심리 | **중립** | 48/100 (예탁금·CMA·주식형 펀드·신용·해외파생) · 12-24 |
+|  | 실탄 반등 지표 | **낮음** | 70/200 = 대기자금 백분위 0 + (100 − 장기 체력 30) · 12-24 (높을수록 이후 60일 코스피에 우호적 — 2023~ 검증 통과, 근거 중간) |
+| 🧭 | 장세 판정 v0.2 | **박스·변동성 보통** | 선물 무포지션 · 옵션: 위클리 아이언콘도르 후보(IV>RV 확인, 날개 필수) · 12-24 |
+
+*점수는 판단을 돕는 계기판(지표별 3년 백분위 평균, 0=매우약함~100=매우강함)이며 단독 매매 신호가 아님. 시장 체력은 125일 추세·200일선·52주 신고/신저가·20일 등락 같은 중장기 지표라 하루 이틀 급반등에는 천천히 따라옴 — 그날 흐름은 맨 윗줄. 자세히: 주도주 대시보드 ⑮ 장세 지표.*
+
+<!-- /mkt-block -->
+
+
+---
+
+## 🔗 출처
+
+**미국 휴장·재료**
+- [FourWeekMBA — Is the Stock Market Open on Christmas and New Year's? 2026-27 Hours](https://fourweekmba.com/stock-market-holidays-2026-2027/)
+- [NYSE — Holidays & Trading Hours](https://www.nyse.com/markets/hours-calendars)
+- [StockAnalysis — Trump calls unanimous chip export bill a trade war risk, with veto decision due by January 1](https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/)
+- [CNBC — UAE 'Spy Sheikh' gives up 49% stake in Trump family's proposed crypto bank](https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html)
+- [CNBC — Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties](https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html)
+- [CNBC — Copper faces a $332 billion mining investment gap even as prices slide](https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html)
+- [White House — Presidential Message on the 250th Anniversary of Washington's Crossing of the Delaware](https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-250th-anniversary-of-general-george-washingtons-crossing-of-the-delaware/)
+- [新华财经 — 东京股市下跌 日经225指数跌1.34% (12/23)](https://www.cnfin.com/gs-lb/detail/20261223/4512904_1.html)
+- [Finviz — Economic Calendar (week of 2026-12-28)](https://finviz.com/calendar/economic?dateFrom=2026-12-28)
+
+**데이터**
+- 미국 지수: **12/24(목) 종가 그대로**(12/25 휴장). PC 조회 스크립트 idx_close.py(네이버 증권·야후 교차확인, 12-26 06:21 확인) — 나스닥 25,187.15(+0.63%), S&P500 7,430.93(+0.71%), 다우 50,539.15(+0.86%), 러셀2000 2,701.40(+0.47%), SOX 9,743.25(−0.90%), 나스닥100 28,003.51(+0.50%), VIX 14.82(−5.48%).
+- 금리·유가: rate_close.py(12-26 06:21 확인) — 2년물 4.85%·10년물 5.04%·30년물 5.43%는 미 재무부 12/24 고시, 표의 %p 등락은 직전 리포트 기재치 대비. WTI 2월물 \$80.63(−0.81%)·브렌트 2월물 \$90.65는 CNBC·야후 개별 계약 교차확인.
+- 코스피200 야간선물: k200_night.py(LS) — 12/25 국내 휴장으로 신규 세션 없음(STALE). 표의 값은 12/24 세션 06:00 확정 795.00 / −1.75 / −0.22%.
+- 달러인덱스·금·비트코인: us_macro.py 야후 보조값(12-26 06:21 KST). 국채 입찰: TreasuryDirect. 정책 일정: policy_watch.py(congress.gov·연방관보·USTR). SK하이닉스 ADR은 직전 리포트 기재치(12/24 종가). 직전 평일 리포트 `US_Market_Report_2026-12-25.md`.
+
+---
+
+*본 리포트는 정보 제공 목적이며 투자 권유가 아닙니다. 투자의 최종 판단과 책임은 투자자 본인에게 있습니다.*
+
+</script>
+<script>document.getElementById('content').innerHTML=marked.parse(document.getElementById('md').textContent.replace(/(^|[^~\\])~(?!~)/g,'$1\\~').replace(/\*\*(?=\S)([^*\n]*?\S)\*\*/g,'<strong>$1</strong>'));
+[].forEach.call(document.querySelectorAll('#content p,#content li'),function(e){var n=e.firstChild;while(n&&n.nodeType==3&&!n.textContent.trim())n=n.nextSibling;if(n&&n.nodeName=='STRONG'){var k=/^\s*([\u2460-\u2473\u2776-\u277F\u24F5-\u24FE]|\d{1,2}\.\s)/.test(n.textContent)?'num':(e.nodeName=='LI'||e.parentNode.nodeName=='LI')?'key':'sub';n.className+=' lead '+k;}});
+document.querySelectorAll('#content table').forEach(function(t){var h=t.querySelector('tr');if(!h)return;var c0=h.cells[0].textContent,n=h.cells.length;if(/^\s*\uC9C0\uD45C\s*$/.test(c0)&&n==4){t.className='dash';}else if(/^\s*\uB0A0\uC9DC/.test(c0)&&n==5){t.className='pol';[].forEach.call(t.rows,function(r){r.cells[0].innerHTML=r.cells[0].innerHTML.replace(/~/g,'~<wbr>');});}else if(/^\s*\uC885\uBAA9/.test(c0)&&n==6){t.className='earn';}else if(/^\s*(\uC77C\uC2DC|\uB0A0\uC9DC)/.test(c0)&&n==3){t.className='sched';}else if(n>=5){t.className='wide';}});</script>
+</body></html>
