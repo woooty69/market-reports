@@ -1,0 +1,340 @@
+﻿<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><link rel="icon" type="image/png" href="https://woooty69.github.io/report-hub/static/icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>US Market Report 2026-12-30</title>
+<style>
+body{max-width:960px;margin:0 auto;padding:14px;font-family:system-ui,'Malgun Gothic',sans-serif;line-height:1.55;color:#222}
+table{table-layout:fixed;border-collapse:collapse;width:100%;margin:10px 0;font-size:13px}
+th,td{border:1px solid #d0d0d0;padding:4px 6px;vertical-align:top;word-break:break-word;overflow-wrap:break-word}
+th{background:#f4f4f6}
+table:first-of-type th,table:first-of-type td{font-size:15.6px;font-weight:bold}
+table:first-of-type th:nth-child(1),table:first-of-type td:nth-child(1){width:33%}
+table:first-of-type th:nth-child(2),table:first-of-type td:nth-child(2){width:29%}
+table:first-of-type th:nth-child(3),table:first-of-type td:nth-child(3){width:38%}
+table th:nth-child(1),table td:nth-child(1){width:6%}
+table th:nth-child(2),table td:nth-child(2){width:34%}
+table th:nth-child(3),table td:nth-child(3){width:12%}
+table th:nth-child(4),table td:nth-child(4){width:48%}
+/* 2026-12-04 user: macro dashboard table (first header cell = indicator) - wider col 1, narrower col 2 */
+table.dash th:nth-child(1),table.dash td:nth-child(1){width:22%;word-break:keep-all}
+table.dash th:nth-child(2),table.dash td:nth-child(2){width:18%}
+table.dash th:nth-child(3),table.dash td:nth-child(3){width:14%}
+table.dash th:nth-child(4),table.dash td:nth-child(4){width:46%}
+/* 2026-12-04 user: policy D-day board (date|D-day|event|sector|direction) */
+table.pol th:nth-child(1),table.pol td:nth-child(1){width:13%}
+table.pol th:nth-child(2),table.pol td:nth-child(2){width:8%;white-space:nowrap}
+table.pol th:nth-child(3),table.pol td:nth-child(3){width:40%}
+table.pol th:nth-child(4),table.pol td:nth-child(4){width:33%}
+table.pol th:nth-child(5),table.pol td:nth-child(5){width:6%;text-align:center}
+/* 2026-12-04 user: earnings signal (name|EPS|sales|guidance|reaction|signal), schedule (time|event|point) */
+table.earn th:nth-child(1),table.earn td:nth-child(1){width:15%;word-break:keep-all}
+table.earn th:nth-child(2),table.earn td:nth-child(2){width:13%}
+table.earn th:nth-child(3),table.earn td:nth-child(3){width:15%}
+table.earn th:nth-child(4),table.earn td:nth-child(4){width:37%}
+table.earn th:nth-child(5),table.earn td:nth-child(5){width:12%}
+table.earn th:nth-child(6),table.earn td:nth-child(6){width:8%;text-align:center}
+table.sched th:nth-child(1),table.sched td:nth-child(1){width:20%}
+table.sched th:nth-child(2),table.sched td:nth-child(2){width:38%}
+table.sched th:nth-child(3),table.sched td:nth-child(3){width:42%}
+table.wide{table-layout:auto}
+table.wide th,table.wide td{width:auto !important}
+h1{font-size:22px} h2{margin-top:24px;border-top:1px solid #eee;padding-top:14px;font-size:18px}
+/* 2026-12-15 user: titles and lead bold (section-like) text in readable blue */
+#content h1,#content h2{color:#1e40af}#content strong.lead.num{color:#6d28d9}#content h3,#content h4,#content strong.lead.sub{color:#047857}#content strong.lead.key{color:#c2410c}
+blockquote{border-left:4px solid #4a90d9;background:#f6f9fc;margin:10px 0;padding:8px 12px}
+code{background:#f0f0f0;padding:1px 4px;border-radius:3px}
+@media(max-width:600px){
+  body{padding:8px}
+  table{font-size:11.5px;margin:8px 0}
+  th,td{padding:3px 4px}
+  table:first-of-type th,table:first-of-type td{font-size:13.8px}
+  table th:nth-child(1),table td:nth-child(1){width:5%}
+  table th:nth-child(2),table td:nth-child(2){width:30%}
+  table th:nth-child(3),table td:nth-child(3){width:12%}
+  table th:nth-child(4),table td:nth-child(4){width:53%}
+  table.dash th:nth-child(1),table.dash td:nth-child(1){width:24%}
+  table.dash th:nth-child(2),table.dash td:nth-child(2){width:19%}
+  table.dash th:nth-child(3),table.dash td:nth-child(3){width:15%}
+  table.dash th:nth-child(4),table.dash td:nth-child(4){width:42%}
+  table.pol th:nth-child(1),table.pol td:nth-child(1){width:17%}
+  table.pol th:nth-child(2),table.pol td:nth-child(2){width:11%}
+  table.pol th:nth-child(3),table.pol td:nth-child(3){width:36%}
+  table.pol th:nth-child(4),table.pol td:nth-child(4){width:29%}
+  table.pol th:nth-child(5),table.pol td:nth-child(5){width:7%}
+  table.earn th:nth-child(1),table.earn td:nth-child(1){width:17%}
+  table.earn th:nth-child(2),table.earn td:nth-child(2){width:14%}
+  table.earn th:nth-child(3),table.earn td:nth-child(3){width:16%}
+  table.earn th:nth-child(4),table.earn td:nth-child(4){width:30%}
+  table.earn th:nth-child(5),table.earn td:nth-child(5){width:13%}
+  table.earn th:nth-child(6),table.earn td:nth-child(6){width:10%}
+  table.sched th:nth-child(1),table.sched td:nth-child(1){width:22%}
+  table.sched th:nth-child(2),table.sched td:nth-child(2){width:36%}
+  table.sched th:nth-child(3),table.sched td:nth-child(3){width:42%}
+}
+</style></head><body><div id="content">Loading...</div>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script id="md" type="text/markdown">
+# 📈 미국증시 데일리 리포트
+### 2026년 12월 30일(수) 작성 · 기준일: 12월 29일(화) 현지 정규장
+
+## 주요 지수·자산
+
+| 지표 | 종가 / 레벨 | 등락 |
+| --- | --- | --- |
+| 나스닥 종합 | 24,936.33 | **−0.62%** (−154.30, 고가 25,114.65·저가 24,882.17) |
+| S&P 500 | 7,393.40 | **−0.34%** (−25.57, 고가 7,418.03·저가 7,376.74) |
+| 다우존스 | 50,455.94 | **−0.05%** (−25.98, 고가 50,584.99·저가 50,344.04) |
+| 러셀 2000 | 2,686.33 | **−0.22%** (−5.86, 고가 2,697.44·저가 2,678.43) |
+| 필라델피아 반도체(SOX) | 9,634.80 | **−1.94%** (−190.28, 고가 9,789.49·저가 9,600.18) |
+| SK하이닉스 ADR (SKHY) | \$117.32 | **−3.42%** (−\$4.16) |
+| 코스피200 야간선물 | 783.75 (12/29 세션 06:00 확정) | **−2.33%** (−18.70, 시가 801.85·고가 802.20·저가 782.05) |
+| 미국채 2년물 | 4.85% | **+0.00%p** (시장 기준 0.0bp) |
+| 미국채 10년물 | 5.07% | **+0.03%p** (시장 기준 +3.0bp) |
+| WTI 유가 | \$78.71 | **−1.88%** (전일 기재 \$80.22 대비 / 시장 기준 2월물 −1.48%, 브렌트 2월물 \$89.02) |
+
+*※ 12/29(화) 현지 정규장 종가 기준. 연말 얇은 거래 속에 반도체가 1월 1일 수출통제현대화법 발효를 앞두고 다시 밀리며 S&P500은 7,393.40(−0.34%)으로 이틀 연속 내렸다. 나스닥은 24,936.33(−0.62%), 다우는 50,455.94(−0.05%)로 보합권이었다. SOX는 9,634.80(−1.94%)으로 전날 반등분을 모두 반납했고, 마이크론이 −4.54%로 낙폭을 키웠다. 10년물은 장중 5.105%까지 올라 약 4주 만의 최고를 찍은 뒤 5.07%로 마감했고, 7년물 입찰 수요가 약했다. VIX는 15.52(+0.58%)다.*
+
+> **오늘의 프레임** — 칩 수출통제법 발효(1/1) 앞두고 반도체 재차 매도, 이틀 연속 하락 · 7년물 입찰 부진에 10년물 장중 5.1% · 12/31 새벽 FOMC 의사록과 1/1 법 발효·캐나다 자동차 관세 50%가 관문
+
+---
+
+## 🗓 시장 요약
+
+**① S&P500 7,393.40(−0.34%)·나스닥 24,936.33(−0.62%)·다우 50,455.94(−0.05%) — 보합 출발 뒤 오후 들어 낙폭 확대**
+S&P500은 **7,393.40(−25.57, −0.34%)**, 나스닥은 **24,936.33(−154.30, −0.62%)**, 다우는 **50,455.94(−25.98, −0.05%)**로 마감했다. 개장 직후 보합권을 오가던 지수는 오후 들어 반도체 매도가 커지며 S&P500이 장중 7,376.74까지 밀렸고, 한때 S&P500 종목의 약 70%가 내렸다. 나스닥100은 **27,755.77(−168.87, −0.61%)**, 러셀2000은 **2,686.33(−5.86, −0.22%)**, VIX는 **15.52(+0.09, +0.58%)**다. 알파벳(GOOGL) **\$285.55(−1.59%)**, 넷플릭스(NFLX) **\$63.03(−2.43%)** 등 고평가 대형 기술주가 이틀째 지수를 눌렀다. 산타 랠리 구간(12/24~1/5)에서 S&P500은 이틀 연속 하락했고, 10월 고점 대비 약 5.6% 아래에 있다.
+
+**② 반도체 SOX −1.94% — 수출통제법 1월 1일 발효 앞두고 마이크론 −4.54%·아스테라랩스 −5.31%**
+SOX는 **9,634.80(−190.28, −1.94%)**으로 전날 +0.84% 반등을 모두 되돌렸다. 마이크론(MU) **\$712.35(−4.54%)**, 아스테라랩스(ALAB) **\$197.75(−5.31%)**, 인텔(INTC) **\$57.50(−1.61%)**, AMD **\$476.95(−1.48%)**, 브로드컴(AVGO) **\$397.98(−1.52%)**, 엔비디아(NVDA) **\$140.11(−1.23%)**가 함께 내렸다. 중국의 첨단 칩·장비 접근을 더 막는 법이 금요일(1/1) 발효를 앞두고 있고, 장 후반으로 갈수록 매도가 커졌다. 반도체 ETF(SMH)는 오후 3시 기준 −1.81%로 오전 11시(−0.93%)의 두 배 가까이 밀렸다.
+
+**③ 쿠바 '1단계' 발언 — 크루즈·항공 이틀째 약세, 바이오·양자는 개별 호재**
+트럼프 대통령이 아바나항 타격을 쿠바를 바꾸기 위한 작전의 '1단계'라고 부르자 노르웨이지안크루즈(NCLH) **\$17.61(−1.62%)**, 아메리칸항공(AAL) **\$12.17(−0.65%)**, 카니발(CCL) **\$29.85(−0.23%)**가 이틀째 내렸다. 반면 모더나(MRNA)는 특허 항소심 승소로 **\$251.00(+6.89%)**로 S&P500 상승률 1위였고, 아이온큐(IONQ)는 S&P 미드캡 400 편입 소식에 **\$32.05(+8.39%)**로 올랐다. 옥타(OKTA)도 **\$242.50(+4.99%)**로 강했다.
+
+**④ 미국채 — 2년물 4.85%(0.0bp)·10년물 5.07%(+3.0bp)·30년물 5.46%(+2.0bp)**
+2년물은 **4.85%**로 제자리였고 10년물은 **5.07%**, 30년물은 **5.46%**로 장기물 중심으로 올랐다. 10년물은 장중 **5.105%**로 약 4주 만의 최고를 기록했다가 상승폭을 줄였다. 440억 달러 7년물 입찰이 낙찰금리 4.985%로 약한 수요를 보인 것이 장기물을 밀어 올렸다.
+
+**⑤ WTI \$78.71(−1.48%)·브렌트 \$89.02(−1.25%) — 쿠바 프리미엄 소멸 이어져, 호르무즈는 여전히 변수**
+WTI 2월물은 장중 **\$81.18**까지 올랐다가 **\$78.71(−\$1.18, −1.48%)**로, 브렌트 2월물은 **\$89.02(−\$1.13, −1.25%)**로 마감했다. 이란이 미국의 직접 협상 제안에 조건을 내걸며 장 초반 유가를 끌어올렸지만, 쿠바 리스크가 공급과 무관하다는 인식에 반락했다. 달러인덱스는 **106.77(+0.35%)**로 이틀째 올라 2022년 이후 최고의 한 해를 앞두고 있다. 금은 **\$3,553.10(−1.39%)**, 비트코인은 **\$47,946.29(−2.08%)**로 내렸다.
+
+**⑥ 🇰🇷 SK하이닉스 ADR \$117.32(−3.42%)·코스피200 야간선물 783.75(−2.33%, 12/29 세션 06:00 확정)**
+
+SK하이닉스 ADR은 장중 저가 \$116.46(−4.13%)까지 밀린 뒤 **\$117.32(−\$4.16, −3.42%)**로 마감해 이틀 연속 내렸다. 코스피200 야간선물은 06:00 확정 종가 783.75로 화요일 주간 종가 802.45 대비 −18.70포인트(−2.33%)였다. 시가 801.85·고가 802.20에서 미국 반도체 낙폭 확대와 함께 저가 782.05 부근으로 밀려 끝났다. 앞서 29일 코스피는 전날 급락(−2.1%)을 딛고 약 1.9% 반등했지만, 야간에는 그 상승분을 대부분 되돌렸다.
+
+---
+
+## 1. 업종별 흐름
+
+**상승 업종·종목**
+- **바이오** — 모더나(MRNA) +6.89%. 연방항소법원이 코로나 백신 특허 소송에서 정부 계약자 면책 주장을 받아들여 13억 달러 추가 지급 부담이 사라졌다.
+- **양자컴퓨팅** — 아이온큐(IONQ) +8.39%, 리게티(RGTI) +3.23%, 디웨이브(QBTS) +3.10%. 아이온큐의 S&P 미드캡 400 편입 결정이 업종 전반으로 번졌다.
+- **사이버보안** — 옥타(OKTA) +4.99%. 별도 회사 발표 없이 업종 강세 속에 올랐다.
+
+**하락 업종·종목**
+- **반도체** — 마이크론(MU) −4.54%, 아스테라랩스(ALAB) −5.31%, 인텔(INTC) −1.61%, 브로드컴(AVGO) −1.52%, AMD −1.48%, 엔비디아(NVDA) −1.23%. 1월 1일 수출통제현대화법 발효를 앞둔 매도가 오후에 커졌다.
+- **메모리** — SK하이닉스 ADR −3.42%, 마이크론 −4.54%. 칩 장비 통제와 중국 CXMT 제재 해제 부담이 이틀째 이어졌다.
+- **대형 기술·미디어** — 알파벳(GOOGL) −1.59%, 넷플릭스(NFLX) −2.43%. 고평가 대형주가 장기 금리 상승에 약했다.
+- **크루즈·항공** — NCLH −1.62%, AAL −0.65%, CCL −0.23%. 트럼프 대통령의 쿠바 '1단계' 발언에 추가 군사행동 우려가 남았다.
+
+**시장의 시선** — 전날은 칩 법안을 '선반영된 악재'로 보고 반도체를 샀다면, 이날은 법 발효를 사흘 앞두고 포지션을 줄이는 쪽으로 돌아섰다. 여기에 7년물 입찰 부진으로 10년물이 장중 5.1%를 넘자 고평가 기술주가 한 번 더 밀렸다. 연말 거래가 얇아 움직임이 과장될 수 있다는 지적 속에 시장은 12/31 새벽 FOMC 의사록의 '추가 인상' 강도를 기다리고 있다.
+
+---
+
+## 섹션 2. 이슈 종목 10선 — 언론 최다 보도 순 (등락률 순 아님)
+
+**1. 마이크론 (MU) −4.54% — 칩 수출통제법 1월 1일 발효 앞두고 반도체 하락 주도, 5거래일 연속 약세**
+마이크론은 \$712.35(−\$33.91, −4.54%)로 마감했고 장중 저가는 \$708.87(−5.01%)이었다. 블랙웰급 AI 칩의 중국 판매를 막고 메모리 공장용 장비의 중국 반입·정비 통제를 강화하는 수출통제현대화법이 금요일 발효를 앞두면서 반도체 업종에서 가장 크게 밀렸다. 국방부가 중국 최대 D램 업체 CXMT를 1260H 중국군 연계 기업 목록에서 빼기로 한 결정도 이틀째 부담이 됐다. 지난 17일 분기 매출 636억 1,000만 달러로 예상을 웃돈 실적 발표 직후 \$859.81이던 주가는 약 17% 내려왔다.
+
+**2. 엔비디아 (NVDA) −1.23% — 머스크 "스페이스X도 남들과 같은 값에 칩 산다", 수출통제법 발효 앞두고 약세**
+엔비디아는 \$140.11(−\$1.74, −1.23%)로 마감했고 장중 고가는 \$143.15(+0.92%), 저가는 \$139.33이었다. 일론 머스크는 스페이스X가 약 2,500억 달러 규모의 지출을 계획하고 있다는 뉴욕타임스 보도에 대해 엔비디아 칩을 "다른 모든 고객과 같은 가격"에 산다고 반박했다. 1월 1일 발효되는 수출통제법이 블랙웰급 칩의 중국 판매를 규제하는 점도 계속 부담이다. 엔비디아는 10월 사상 최고가 이후 젠슨 황 CEO 관련 논란까지 겹쳐 올해 약 25% 하락했다.
+
+**3. SK하이닉스 ADR (SKHY) −3.42% — 수출통제법·CXMT 제재 해제 이중 부담, 이틀 연속 하락**
+SK하이닉스 ADR은 \$117.32(−\$4.16, −3.42%)로 마감했고 장중 저가는 \$116.46(−4.13%)이었다. 1월 1일 발효되는 수출통제현대화법은 메모리 공장용 장비의 중국 반입과 정비를 더 강하게 통제해 우시에 D램 공장을 둔 회사에 직접 부담이 된다. 국방부의 CXMT 1260H 목록 삭제로 중국 D램 경쟁 우려도 커져 마이크론과 함께 메모리주 약세를 이끌었다. 서울에서 29일 코스피가 약 1.9% 반등했지만 ADR은 이틀 연속 하락해 이틀 합계 약 5.7% 내렸다.
+
+**4. 아스테라랩스 (ALAB) −5.31% — AI 연결칩 업체, 칩 수출통제법 발효 앞두고 AI 반도체 중 최대 낙폭**
+아스테라랩스는 \$197.75(−\$11.10, −5.31%)로 마감했고 장중 저가는 \$195.60(−6.34%)이었다. 중국의 첨단 칩·장비 접근을 더 막는 수출통제법 발효를 앞두고 AI 데이터센터용 연결칩 업체가 반도체 업종에서 가장 크게 밀렸다. 회사는 11월 3일 실적 발표에서 10~12월 분기 매출 7억 3,000만~7억 5,000만 달러를 제시했고, 실적은 2027년 2월 나온다. 이달 16~17일 S&P500 편입 기대에 이틀간 약 25% 올랐다가 21일 약 7% 밀리는 등 변동성이 컸다.
+
+**5. AMD (AMD) −1.48% — 수출통제법 발효 앞두고 AI 칩 동반 약세, 장중 −1.99%**
+AMD는 \$476.95(−\$7.18, −1.48%)로 마감했고 장중 저가는 \$474.50(−1.99%)이었다. 1월 1일 발효되는 수출통제현대화법이 블랙웰급 이상 AI 칩의 중국 판매를 막고 칩 위치 추적을 의무화하는 규제를 담고 있어 AI 가속기 업체 전반에 매물이 나왔다. AMD는 전날 \$484.13(+0.63%)로 반등했지만 하루 만에 그보다 더 내렸다. 고가도 \$483.75에 그쳐 하루 내내 전일 종가를 넘지 못했다.
+
+**6. 인텔 (INTC) −1.61% — 칩 장비 통제 강화법 발효 앞두고 전날 +2.40% 반등분 반납**
+인텔은 \$57.50(−\$0.94, −1.61%)로 마감했고 장중 저가는 \$57.23(−2.07%)이었다. 수출통제현대화법은 DUV 노광장비 등 칩 제조장비의 중국 수출 통제를 넓히는 내용을 담고 있어, 중국 매출 비중이 있는 칩 업체 전반에 부담이 됐다. 인텔은 전날 \$58.44(+2.40%)로 비메모리 반등을 이끌었지만 이날 그 상승분의 대부분을 반납했다. 칩 장비법(H.R. 6207)의 대통령 서명·거부 기한도 1월 2일로 다가와 있다.
+
+**7. 모더나 (MRNA) +6.89% — 연방항소법원, 코로나 백신 특허 소송서 '정부 계약자 면책' 인정… 13억 달러 지급 면해**
+모더나는 \$251.00(+\$16.18, +6.89%)로 마감해 S&P500 상승률 1위였고 장중 고가는 \$253.40(+7.91%)이었다. 연방순회항소법원은 연방법 1498조가 모더나에 적용되지 않는다고 본 델라웨어 연방법원 판결을 뒤집었다. 모더나는 3월 아버터스·제네반트와 합의하며 9억 5,000만 달러를 먼저 지급하고 항소에서 지면 13억 달러를 더 내기로 했는데, 이번 승소로 추가 지급을 피하게 됐다. 정부 조달 백신의 특허 책임 범위를 정한 판결이라 업계 전반에 의미가 크다는 평가다.
+
+**8. 아이온큐 (IONQ) +8.39% — S&P 미드캡 400 편입 확정, 양자컴퓨팅주 동반 강세**
+아이온큐는 \$32.05(+\$2.48, +8.39%)로 마감했고 장중 고가는 \$34.45(+16.50%)였다. S&P 다우존스 인디시스는 1월 4일 개장 전 아이온큐가 에퀴터블 홀딩스(EQH)를 대신해 S&P 미드캡 400에 들어간다고 발표했다. 지수 편입에 따른 패시브 자금 유입 기대에 장 초반 10% 넘게 올랐고, 리게티(RGTI) \$10.56(+3.23%)·디웨이브(QBTS) \$8.99(+3.10%) 등 양자컴퓨팅주가 함께 올랐다. 다만 장 후반 차익 매물로 고점 대비 상승폭은 절반가량 줄었다.
+
+**9. 노르웨이지안크루즈 (NCLH) −1.62% — 트럼프 "쿠바 타격은 1단계", 추가 군사행동 우려에 이틀째 하락**
+노르웨이지안크루즈는 \$17.61(−\$0.29, −1.62%)로 마감했고 장중 저가는 \$17.33(−3.16%)이었다. 트럼프 대통령은 아바나항 조선소 타격을 쿠바를 바꾸기 위한 작전의 '1단계'라고 표현해 추가 군사행동 가능성을 열어뒀고, 백악관은 타격을 지지하는 반응을 모은 자료를 발표했다. 카리브해 노선 비중이 큰 크루즈 업체가 장중 2~3% 밀렸고, 전날(−2.98%)에 이어 이틀 연속 내렸다. 카니발(CCL)은 \$29.85(−0.23%)로 하락폭이 작았다.
+
+**10. 아메리칸항공 (AAL) −0.65% — 쿠바 긴장 지속에 항공·여행주 약세, 장중 −1.63%**
+아메리칸항공은 \$12.17(−\$0.08, −0.65%)로 마감했고 장중 저가는 \$12.05(−1.63%)였다. 쿠바 노선이 많은 아메리칸항공은 전날 연방항공청의 쿠바 영공 운항 금지 규제로 미국·쿠바 간 24편을 모두 취소한다고 발표했고, 트럼프 대통령의 '1단계' 발언으로 노선 차질 장기화 우려가 이어졌다. 여행 예약 사이트 등 여행 관련주도 함께 밀렸다. 다만 WTI가 \$78.71(−1.48%)로 내려 연료비 부담이 줄면서 하락은 제한됐다.
+
+---
+
+## 3. 구루·기관 코멘트
+
+**증권사 리포트**
+- **SMBC닛코(조 라보르냐)** — 시장이 앞으로 네 차례에서 다섯 차례, 합계 100~125bp의 금리 인상을 반영하고 있다고 짚었다. 11월 근원 PCE가 전년 대비 3.4%로 3년 만의 최고였다는 점이 근거다.
+- **USAGOLD** — 금이 2013년 이후 가장 약한 한 해를 앞두고 있다며 지지선 \$3,567, 저항선 \$3,600을 제시했다. 이날 금 근월물은 \$3,553.10으로 지지선 아래에서 마감했다.
+
+**구루·시장 코멘트**
+- **팀 워터러(KCM 트레이드)** — 시장이 미국의 쿠바 타격을 "대체로 털어냈다"고 평가했다. 실제 WTI는 이틀 연속 내렸다.
+- **헨리 지머(CSIS)** — 쿠바 사태가 "훨씬 더 제한적"이라며 확전 가능성을 낮게 봤다.
+- **니컬러스 콜라스(데이터트렉)** — 소비자 심리 지표가 금융위기·팬데믹 때보다 낮다며 소비 둔화 위험을 짚었다.
+
+---
+
+## 4. 일정·관전 포인트
+
+| 일시(KST) | 이벤트 | 관전 포인트 |
+| --- | --- | --- |
+| 12/30(수) | 국내 증시 개장 | 야간선물 783.75(−2.33%)·SOX −1.94%·SK하이닉스 ADR −3.42% — 반도체 중심 약세 출발 가능성 |
+| 12/30(수, 현지)까지 | H.R. 2480(반도체 공급망 보안법)·H.J.Res. 210(캘리포니아 비도로 엔진·선박 배출규정 무효 결의) 서명·거부 기한 | 반도체, 조선·해운 |
+| 12/30(수, 현지) | 한국산 용접 송유관(Welded Line Pipe) 반덤핑·상계관세 관련 연방관보 고시 | 강관(세아제강지주·휴스틸) |
+| 12/31(목) 04:00 | 12월 FOMC 의사록 | 예상·이전 없음 — 2027년 추가 인상 폭 논의, 시장은 100~125bp 추가 인상 반영 |
+| 12/31(목) 22:30 | 주간 신규 실업수당 청구 | 해고는 낮은 수준 유지 중 — 11월 고용은 −6,000명 |
+| 12/31(목, 현지) | 2026년 마지막 거래일 | 연간 S&P500 수익률 확정(현재 약 +8%) |
+| 2027-01-01(현지) | 수출통제현대화법(S. 6088) 무서명 발효·캐나다산 자동차·부품 관세 50% 인상 예고일·미국 증시 휴장 | AI 칩·반도체 장비, 자동차·부품 |
+| 2027-01-02(현지)까지 | 칩 장비법(H.R. 6207)·커넥티드카 보안법(H.R. 8730) 서명·거부 기한 | 반도체 장비, 자동차·부품 |
+| 2027-01-03(현지) | 제120대 의회 개원 — 민주당 상·하원 다수당 | 쿠바 군사행동·관세 견제 |
+| 2027-01-04(현지) | 아이온큐 S&P 미드캡 400 편입 | 양자컴퓨팅 |
+| 2027-01-05(현지) | USTR 301조 '구조적 과잉생산' 14개국(한국 포함) 공청회 신청 마감·산타 랠리 마지막 날 | 대미 수출주 전반 |
+| 2027-01-06(현지) | 배터리 232조 국가안보 조사 의견 마감 | 2차전지 |
+| 2027-01-08·01-13(현지) | 12월 고용보고서·12월 CPI | 1월 FOMC 전 마지막 핵심 지표 |
+| 2027-01-26~27(현지) | FOMC | CME 페드워치 1월 25bp 인상 확률 약 82% |
+| 2027-02-09(현지) | 하원 에너지·상무위 AI 청문회 — 머스크·아모데이·올트먼·저커버그·피차이 증언 | AI·빅테크 규제 |
+
+### 🇰🇷 한국 관전 포인트
+- **지수 — 코스피200 야간선물 783.75(−2.33%).** 29일 주간 반등분(약 +1.9%)을 대부분 되돌려 반도체 대형주 중심 약세 출발이 예상된다.
+- **반도체 — 1월 1일 수출통제법 발효.** 메모리 장비의 중국 반입·정비 통제가 강화돼 우시·시안 공장을 둔 SK하이닉스·삼성전자에 부담이다. 마이크론 −4.54%·SK하이닉스 ADR −3.42%로 미국에서 먼저 반영됐다.
+- **강관 — 한국산 용접 송유관 반덤핑·상계관세 고시.** 연방관보 사전공개에 한국이 대상으로 올라 세아제강지주·휴스틸 등 대미 강관 수출주의 관세율 변화를 점검할 필요가 있다.
+- **자동차·부품 — 1월 1일 캐나다산 자동차·부품 관세 50% 예고.** 연기 발표가 없는 상태라 캐나다 경유 부품 비중이 큰 업체는 점검이 필요하다.
+- **바이오 — 모더나 특허 항소심 승소.** 정부 조달 백신의 특허 면책이 인정돼 mRNA·위탁생산(CDMO) 업종 투자심리에 우호적이다.
+
+## 🏛 매크로·정책 브리핑 — 지표·연준·워싱턴
+
+**📊 매크로 계기판**
+
+| 지표 | 값 | 변화 | 읽는 법 |
+| --- | --- | --- | --- |
+| 미국채 10년물 | 5.07% | +3.0bp | 장중 5.105%로 약 4주 만의 최고, 7년물 입찰 부진 |
+| 미국채 2년물 | 4.85% | 0.0bp | 1월 인상 기대 그대로 |
+| 달러인덱스 | 106.77 | +0.35% | 이틀째 상승, 2022년 이후 최고의 한 해 앞둬 |
+| WTI | \$78.71 | −1.48% | 2월물, 쿠바 프리미엄 이틀째 소멸 |
+| 금 | \$3,553.10 | −1.39% | 달러 강세에 \$3,567 지지선 이탈 |
+| 비트코인 | \$47,946.29 | −2.08% | '극단적 공포' 구간 |
+| VIX | 15.52 | +0.09 | 낙폭 대비 차분, 16 아래 |
+
+→ 단기금리는 그대로인데 장기금리·달러만 올랐다 — 공급 부담(입찰)과 인플레이션 경계가 기간 프리미엄을 밀어 올리는 모습이라, 고평가 기술주에 불리한 조합이다.
+
+**① 경제지표**
+- **주요(High) 지표 발표 없음** — 이날은 FHFA 10월 주택가격지수(예상 +0.1%·이전 0.0%)와 댈러스 연은 12월 서비스업 지수(이전 −2.1)가 예정됐지만 실제치는 확인 불가다. 앞서 나온 미시간대 소비자심리는 1978년 월간 조사 이후 최저, 콘퍼런스보드 소비자신뢰는 2020년 이후 최대 월간 낙폭이었다 → 다음 지표는 12/31 주간 실업수당 청구, 핵심은 1월 8일 12월 고용보고서(11월 −6,000명)와 1월 13일 12월 CPI.
+
+**② 연준·금리 경로**
+- **국채 입찰 부진** — 440억 달러 7년물은 낙찰 4.985%·응찰률 2.30(직전 2.43)·간접 50.4%(직전 57.6%)로 해외 수요가 크게 줄었다. 전날 2년물(응찰 2.47)·5년물(응찰 2.26)에 이어 이번 주 세 입찰 모두 응찰률이 직전보다 낮았다 → 장기물 금리 상승, 10년물 장중 5.105%.
+- **다음 FOMC 확률** — CME 페드워치의 1월 27일 FOMC 25bp 인상 확률은 약 82%다. 연준은 12월 9일 기준금리를 4.00~4.25%로 올렸다 → 12/31 새벽 공개되는 12월 의사록이 2027년 인상 폭의 단서.
+- **트럼프 대통령의 연준 압박** — 전날 "연준이 가장 크고 위험한 적"이라며 인하를 요구했지만 2년물은 이틀째 4.85%에서 움직이지 않았다.
+- 연준 공식 발표는 지역재투자법(CRA) 자산 기준 연례 조정 외에 없었고, 위원 공개 발언은 확인되지 않았다.
+
+**③ 백악관·행정부**
+- **쿠바 '1단계'** — 트럼프 대통령은 아바나항 조선소 타격을 쿠바를 바꾸기 위한 작전의 '1단계'라고 불렀고, 백악관은 타격 지지 반응을 모은 자료를 냈다. 추가 타격은 예상하지 않는다면서도 쿠바가 대응하면 더 강한 조치를 경고했다 → 크루즈·항공 이틀째 약세.
+- **이란·호르무즈** — 트럼프 대통령은 미국이 호르무즈 해협을 '완전히 통제'하고 있다고 했고, 이란은 직접 협상이 미국의 조건 수용에 달렸다고 맞섰다. 14일 이후 해협 안팎에서 수십 척이 공격받았다 → 유가 하단 지지.
+- **수출통제현대화법 1월 1일 무서명 발효** — 백악관은 서명·거부 없이 법률이 되도록 두겠다는 입장을 유지했다 → 반도체·장비.
+- **캐나다 자동차·부품 관세 50%(1월 1일)** — 연기 발표는 아직 없다 → 자동차·부품.
+
+**④ 의회·입법·규제**
+- **수출통제현대화법(S. 6088) — 양원 통과 → 대통령 송부(12/21) → 1/1 무서명 발효** — AI 칩 중국 판매 금지·칩 위치 추적·DUV 장비 통제 → 반도체.
+- **H.R. 2480(반도체 공급망 보안법)·H.J.Res. 210(캘리포니아 선박·비도로 엔진 배출규정 무효) — 대통령 송부(12/18) → 12/30 서명·거부 기한**, 서명 여부는 아직 확인되지 않았다 → 반도체, 조선·해운.
+- **AI 청문회 예고** — 차기 하원 에너지·상무위원장 프랭크 펄론(민주)은 2월 9일 머스크·아모데이·올트먼·저커버그·피차이 등 AI 기업 CEO를 증인으로 부르겠다고 발표했다 → AI·빅테크 규제 리스크.
+- **연방항소법원 모더나 판결** — 정부 조달 백신에 연방법 1498조 면책을 인정했다 → 바이오.
+- **상무부** — 한국산 용접 송유관 반덤핑·상계관세 관련 고시가 30일자 연방관보에 사전 공개됐다 → 강관.
+
+**⑤ 지정학·원자재**
+- 이란이 미국의 직접 협상 제안에 조건을 걸며 WTI가 장중 \$81.18까지 올랐지만, 쿠바는 산유국이 아니고 추가 공급 차질이 없다는 인식에 \$78.71(−1.48%)로 하락 마감했다 → 정유·항공 원가 부담 완화. 브렌트도 \$89.02(−1.25%)로 내렸지만 2월 미·이스라엘의 이란 공격 이전 약 \$72보다는 여전히 높다. 금은 달러 강세에 \$3,553.10(−1.39%)으로 2013년 이후 가장 약한 한 해를 앞두고 있다.
+
+**⑥ 월가의 시선**
+- **SMBC닛코(조 라보르냐)** — 시장은 앞으로 네 차례에서 다섯 차례(100~125bp)의 추가 인상을 반영 중이며, 근원 PCE 3.4%가 근거라고 봤다.
+- **KCM 트레이드(팀 워터러)** — 시장이 쿠바 타격을 대체로 털어냈다며 지정학보다 금리·연준이 변수라고 봤다.
+- **데이터트렉(니컬러스 콜라스)** — 소비자 심리가 금융위기·팬데믹 때보다 낮아 소비 둔화가 다음 위험이라고 짚었다.
+- **산타 랠리 구간** — 12/24~1/5 구간에서 S&P500은 이틀 연속 내렸다. 최근 세 번의 산타 랠리 기간에도 모두 하락했다.
+
+**🧭 한 줄 결론**
+- 지정학은 하루 만에 소화됐지만 장기금리 5%대와 1월 1일 칩 법안 발효가 반도체·고평가 기술주를 다시 눌렀다. 12/31 새벽 FOMC 의사록이 '추가 인상' 강도를 확인시키면 금리민감주와 AI 반도체의 연초 방향을 가를 다음 관문이 된다.
+
+---
+
+## 🗓 정책 D-day 보드 — 미국 정책 → 한국 섹터
+
+| 날짜(미국) | D-day | 이벤트·단계 | 한국 영향 섹터(대표 종목) | 방향 |
+| --- | --- | --- | --- | --- |
+| 12/30 | D-1 | H.R. 2480 반도체 공급망 보안법 대통령 서명·거부 기한 | 반도체(삼성전자·SK하이닉스·한미반도체) | ◆ |
+| 12/30 | D-1 | H.J.Res. 210(캘리포니아 비도로 엔진·선박 배출규정 무효 결의) 대통령 서명·거부 기한 | 조선(HD한국조선해양·한화오션·삼성중공업·HD현대중공업) | ◆ |
+| 12/30 | D-1 | 한국산 용접 송유관 반덤핑·상계관세 연방관보 고시 | 강관(세아제강지주·휴스틸) | ▼ |
+| 2027-01-01 | D-3 | 수출통제현대화법(S. 6088) 서명·거부 기한 경과 → 무서명 발효 | 반도체(삼성전자·SK하이닉스·한미반도체) | ▼ |
+| 2027-01-02 | D-4 | 칩 장비법(H.R. 6207) 대통령 서명·거부 기한 | 반도체(삼성전자·SK하이닉스·한미반도체) | ◆ |
+| 2027-01-02 | D-4 | 커넥티드카 보안법(H.R. 8730) 대통령 서명·거부 기한 | 자동차·부품(현대차·기아·현대모비스·HL만도) | ▲ |
+| 2027-01-05 | D-7 | USTR 301조 '구조적 과잉생산' 14개국(한국 포함) 공청회 신청 마감 | 통상(자동차·철강·반도체 등 대미 수출주) | ▼ |
+| 2027-01-06 | D-8 | 배터리 232조 국가안보 조사 의견 마감 | 2차전지(LG에너지솔루션·삼성SDI·SK이노베이션·에코프로비엠·포스코퓨처엠) | ▼ |
+
+**🔔 새 단계**
+- 한국산 용접 송유관(Welded Line Pipe) → 반덤핑·상계관세 조사·명령·재심 관련 고시 연방관보 사전공개(12/30자) → 강관(▼, 관세율 변화 점검).
+- H.R. 11487 '전력망 AI 보안·회복력법' → 신규 발의(12/29) → 전력기기·전선(◆, 초기 단계).
+- 국방수권법(S. 4784) → 상원 절차표결 재부결(56대 42) 이후 진전 없음 → 방산(◆, 처리 지연).
+
+**📌 대응 메모** — 2018~2026년 34개 사례 검증에서 한국 섹터 반응은 법안 첫 공식 문서·본회의 표결 단계에서 컸고 서명일 반응은 미미했다(신호 다음 날 시가 진입 시 20거래일 평균 +4.5%, 적중 71%). S. 6088은 이미 발효 결정이 반영된 만큼 1월 1일 당일보다 중국의 희토류 대응과 1월 5일 USTR 301조 일정이 다음 변수다. 투자 권유 아님.
+
+<!-- mkt-block -->
+
+**시장 체력·수급 (자동 계산)**
+
+| | 지표 | 판단 | 값·근거 |
+|---|---|---|---|
+| 🇺🇸 | 미국 시장 체력 | **보통** | 53/100 (5일 -1) (CNN 공포·탐욕 7요소 복제 + VIX 기간구조·CFTC) · 12-29 |
+| 🌏 | 이머징 외국인 자금 | **보통** | 종합 z -0.2 · 한국 -0.8 · 대만 +0.2 · 브라질 -5.6 · 인도 -0.0 · 12-29 (추세추종 성격) |
+| 📅 | 최근 거래일 장세 | **상승 우위** | 코스피 +1.9% (5일 -1.0%) · 상승 1,637·하락 790종목 · 외국인 현물(코스피) -4,180억 · 5일 -13,905억 · 외국인 선물 +3,181계약 · 5일 +2,613 · 12-29 |
+| 🇰🇷 | 한국 시장 체력 | **보통** | 45/100 (5일 -6) · 12-29 |
+|  | 외국인 코스피200 선물 | **매수** | 5일 +2,613계약 · 20일 +20,082 · 미결제 5일 +1.0% · 12-29 (같은 날 지수와 함께 움직이는 동행 지표) |
+|  | 개인 자금 심리 | **중립** | 46/100 (예탁금·CMA·주식형 펀드·신용·해외파생) · 12-28 |
+|  | 실탄 반등 지표 | **보통** | 93/200 = 대기자금 백분위 16 + (100 − 장기 체력 23) · 12-28 (높을수록 이후 60일 코스피에 우호적 — 2023~ 검증 통과, 근거 중간) |
+| 🧭 | 장세 판정 v0.2 | **하락·변동성 보통** | 선물 무포지션 · 옵션: 추세 쪽 방향 위험 — 매도는 날개 넓게 · 12-28 |
+
+*점수는 판단을 돕는 계기판(지표별 3년 백분위 평균, 0=매우약함~100=매우강함)이며 단독 매매 신호가 아님. 시장 체력은 125일 추세·200일선·52주 신고/신저가·20일 등락 같은 중장기 지표라 하루 이틀 급반등에는 천천히 따라옴 — 그날 흐름은 맨 윗줄. 자세히: 주도주 대시보드 ⑮ 장세 지표.*
+
+<!-- /mkt-block -->
+
+
+---
+
+## 5. 출처
+
+**시장 마감·매크로·종목**
+- [Yahoo Finance — Stock market today: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html)
+- [CNBC — S&P 500 books back-to-back losses as long-dated Treasury yields climb](https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html)
+- [BNN Bloomberg(AP) — Wall Street losing ground as declines in big tech and travel stocks weigh on market](https://www.bnnbloomberg.ca/investing/2026/12/29/wall-street-losing-ground-as-declines-in-big-tech-and-travel-stocks-weigh-on-market/)
+- [Local10(AP) — Wall Street losing ground as declines in big tech and travel stocks weigh on market](https://www.local10.com/business/2026/12/29/wall-street-opens-mostly-lower-as-declines-in-travel-and-tech-stocks-weigh-on-market/)
+- [Eurasia Business News — Stock Market Today, December 29, 2026: Treasury Yields Rise and Stocks Slip as the Santa Rally Stalls](https://eurasiabusinessnews.com/2026/12/29/stock-market-today-december-29-2026-treasury-yields-rise-and-stocks-slip-as-the-santa-rally-stalls/)
+- [Stock Titan — Stock Market Today Live, December 29, 2026: Chip Stocks Fall Further in Afternoon Trading](https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026)
+- [CNBC — Moderna wins U.S. appeal, avoids \$1.3 billion payment in Arbutus patent settlement](https://www.cnbc.com/2026/12/29/moderna-wins-us-appeal-in-arbutus-patent-settlement.html)
+- [IPWatchdog — Moderna Settles with Genevant and Arbutus, Ending LNP Patent Dispute](https://ipwatchdog.com/2026/03/04/moderna-settles-genevant-arbutus-ending-lnp-patent-dispute/)
+- [CNBC — House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February](https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html)
+- [CNBC — Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks](https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html)
+- [CNBC — Cuba posed 'direct threat to our homeland', says Trump after U.S. attacks island](https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html)
+- [White House — What They Are Saying: President Trump Orders Precision Strikes](https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/)
+- [Federal Reserve — Agencies release annual asset-size thresholds under CRA regulations](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm)
+- [Trefis — What Matters Now For Astera Labs Stock?](https://www.trefis.com/stock/alab/articles/637688/what-matters-now-for-astera-labs-stock/2026-12-22)
+- [Stablecoin Insider — Why is Micron stock down](https://stablecoininsider.org/why-is-micron-stock-down/)
+- [FHFA — U.S. House Prices Rise 2.5 Percent Year over Year (다음 발표 12/29 일정)](https://www.fhfa.gov/news/news-release/u.s.-house-prices-rise-2.5-percent-year-over-year-up-0.7-percent-quarter-over-quarter)
+- [congress.gov — S. 6088 Export Controls Modernization Act of 2026](https://www.congress.gov/bill/119th-congress/senate-bill/6088)
+- 데이터: 미국 지수는 PC 조회 스크립트(idx_close.py, 네이버 증권·야후 파이낸스 교차확인, 12-30 06:21 확인) 값 — S&P500 7,393.40(−25.57, −0.34%), 나스닥 24,936.33(−154.30, −0.62%), 다우 50,455.94(−25.98, −0.05%), 나스닥100 27,755.77(−0.61%), SOX 9,634.80(−1.94%), VIX 15.52(단일 소스), 러셀2000 2,686.33(단일 소스, −5.86·−0.22%). 금리·유가는 rate_close.py(12-30 06:21 확인) 값 — 2년물 4.85%(0.0bp)·10년물 5.07%(+3.0bp)·30년물 5.46%(+2.0bp)이며 표의 %p 등락은 직전 평일 리포트 기재치(2년물 4.85%, 10년물 5.04%) 대비. WTI 2월물 \$78.71(−1.48%, 01-20 만기)와 브렌트 2월물 \$89.02(−1.25%, 12-30 만기)는 CNBC·야후 개별 계약 교차확인 값이며, 표의 WTI 등락은 직전 평일 기재 \$80.22 대비 −1.88%. 달러인덱스·금·비트코인은 us_macro.py(야후) 참고값. 국채 입찰은 TreasuryDirect 기준. 종목 종가는 us_close.py(네이버 증권 1순위·야후 교차확인). 코스피200 야간선물은 k200_night.py(LS) 값이다. 정책 일정은 policy_watch.py(congress.gov·연방관보·USTR) 기준이다. 업종 등락은 장중 집계, 기업 발표·발언은 언론 보도 기준이다. 직전 종가 체인 `US_Market_Report_2026-12-29.md`.
+
+---
+
+*본 리포트는 공개된 시장 데이터와 언론 보도를 정리한 정보 제공 목적의 자료이며, 특정 종목의 매수·매도를 권유하지 않습니다. 투자 판단과 책임은 투자자 본인에게 있습니다.*
+
+<!-- night-close-patched -->
+
+</script>
+<script>document.getElementById('content').innerHTML=marked.parse(document.getElementById('md').textContent.replace(/(^|[^~\\])~(?!~)/g,'$1\\~').replace(/\*\*(?=\S)([^*\n]*?\S)\*\*/g,'<strong>$1</strong>'));
+[].forEach.call(document.querySelectorAll('#content p,#content li'),function(e){var n=e.firstChild;while(n&&n.nodeType==3&&!n.textContent.trim())n=n.nextSibling;if(n&&n.nodeName=='STRONG'){var k=/^\s*([\u2460-\u2473\u2776-\u277F\u24F5-\u24FE]|\d{1,2}\.\s)/.test(n.textContent)?'num':(e.nodeName=='LI'||e.parentNode.nodeName=='LI')?'key':'sub';n.className+=' lead '+k;}});
+document.querySelectorAll('#content table').forEach(function(t){var h=t.querySelector('tr');if(!h)return;var c0=h.cells[0].textContent,n=h.cells.length;if(/^\s*\uC9C0\uD45C\s*$/.test(c0)&&n==4){t.className='dash';}else if(/^\s*\uB0A0\uC9DC/.test(c0)&&n==5){t.className='pol';[].forEach.call(t.rows,function(r){r.cells[0].innerHTML=r.cells[0].innerHTML.replace(/~/g,'~<wbr>');});}else if(/^\s*\uC885\uBAA9/.test(c0)&&n==6){t.className='earn';}else if(/^\s*(\uC77C\uC2DC|\uB0A0\uC9DC)/.test(c0)&&n==3){t.className='sched';}else if(n>=5){t.className='wide';}});</script>
+</body></html>
