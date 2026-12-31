@@ -1,0 +1,336 @@
+﻿<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><link rel="icon" type="image/png" href="https://woooty69.github.io/report-hub/static/icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>US Market Report 2027-01-01</title>
+<style>
+body{max-width:960px;margin:0 auto;padding:14px;font-family:system-ui,'Malgun Gothic',sans-serif;line-height:1.55;color:#222}
+table{table-layout:fixed;border-collapse:collapse;width:100%;margin:10px 0;font-size:13px}
+th,td{border:1px solid #d0d0d0;padding:4px 6px;vertical-align:top;word-break:break-word;overflow-wrap:break-word}
+th{background:#f4f4f6}
+table:first-of-type th,table:first-of-type td{font-size:15.6px;font-weight:bold}
+table:first-of-type th:nth-child(1),table:first-of-type td:nth-child(1){width:33%}
+table:first-of-type th:nth-child(2),table:first-of-type td:nth-child(2){width:29%}
+table:first-of-type th:nth-child(3),table:first-of-type td:nth-child(3){width:38%}
+table th:nth-child(1),table td:nth-child(1){width:6%}
+table th:nth-child(2),table td:nth-child(2){width:34%}
+table th:nth-child(3),table td:nth-child(3){width:12%}
+table th:nth-child(4),table td:nth-child(4){width:48%}
+/* 2026-12-04 user: macro dashboard table (first header cell = indicator) - wider col 1, narrower col 2 */
+table.dash th:nth-child(1),table.dash td:nth-child(1){width:22%;word-break:keep-all}
+table.dash th:nth-child(2),table.dash td:nth-child(2){width:18%}
+table.dash th:nth-child(3),table.dash td:nth-child(3){width:14%}
+table.dash th:nth-child(4),table.dash td:nth-child(4){width:46%}
+/* 2026-12-04 user: policy D-day board (date|D-day|event|sector|direction) */
+table.pol th:nth-child(1),table.pol td:nth-child(1){width:13%}
+table.pol th:nth-child(2),table.pol td:nth-child(2){width:8%;white-space:nowrap}
+table.pol th:nth-child(3),table.pol td:nth-child(3){width:40%}
+table.pol th:nth-child(4),table.pol td:nth-child(4){width:33%}
+table.pol th:nth-child(5),table.pol td:nth-child(5){width:6%;text-align:center}
+/* 2026-12-04 user: earnings signal (name|EPS|sales|guidance|reaction|signal), schedule (time|event|point) */
+table.earn th:nth-child(1),table.earn td:nth-child(1){width:15%;word-break:keep-all}
+table.earn th:nth-child(2),table.earn td:nth-child(2){width:13%}
+table.earn th:nth-child(3),table.earn td:nth-child(3){width:15%}
+table.earn th:nth-child(4),table.earn td:nth-child(4){width:37%}
+table.earn th:nth-child(5),table.earn td:nth-child(5){width:12%}
+table.earn th:nth-child(6),table.earn td:nth-child(6){width:8%;text-align:center}
+table.sched th:nth-child(1),table.sched td:nth-child(1){width:20%}
+table.sched th:nth-child(2),table.sched td:nth-child(2){width:38%}
+table.sched th:nth-child(3),table.sched td:nth-child(3){width:42%}
+table.wide{table-layout:auto}
+table.wide th,table.wide td{width:auto !important}
+h1{font-size:22px} h2{margin-top:24px;border-top:1px solid #eee;padding-top:14px;font-size:18px}
+/* 2026-12-15 user: titles and lead bold (section-like) text in readable blue */
+#content h1,#content h2{color:#1e40af}#content strong.lead.num{color:#6d28d9}#content h3,#content h4,#content strong.lead.sub{color:#047857}#content strong.lead.key{color:#c2410c}
+blockquote{border-left:4px solid #4a90d9;background:#f6f9fc;margin:10px 0;padding:8px 12px}
+code{background:#f0f0f0;padding:1px 4px;border-radius:3px}
+@media(max-width:600px){
+  body{padding:8px}
+  table{font-size:11.5px;margin:8px 0}
+  th,td{padding:3px 4px}
+  table:first-of-type th,table:first-of-type td{font-size:13.8px}
+  table th:nth-child(1),table td:nth-child(1){width:5%}
+  table th:nth-child(2),table td:nth-child(2){width:30%}
+  table th:nth-child(3),table td:nth-child(3){width:12%}
+  table th:nth-child(4),table td:nth-child(4){width:53%}
+  table.dash th:nth-child(1),table.dash td:nth-child(1){width:24%}
+  table.dash th:nth-child(2),table.dash td:nth-child(2){width:19%}
+  table.dash th:nth-child(3),table.dash td:nth-child(3){width:15%}
+  table.dash th:nth-child(4),table.dash td:nth-child(4){width:42%}
+  table.pol th:nth-child(1),table.pol td:nth-child(1){width:17%}
+  table.pol th:nth-child(2),table.pol td:nth-child(2){width:11%}
+  table.pol th:nth-child(3),table.pol td:nth-child(3){width:36%}
+  table.pol th:nth-child(4),table.pol td:nth-child(4){width:29%}
+  table.pol th:nth-child(5),table.pol td:nth-child(5){width:7%}
+  table.earn th:nth-child(1),table.earn td:nth-child(1){width:17%}
+  table.earn th:nth-child(2),table.earn td:nth-child(2){width:14%}
+  table.earn th:nth-child(3),table.earn td:nth-child(3){width:16%}
+  table.earn th:nth-child(4),table.earn td:nth-child(4){width:30%}
+  table.earn th:nth-child(5),table.earn td:nth-child(5){width:13%}
+  table.earn th:nth-child(6),table.earn td:nth-child(6){width:10%}
+  table.sched th:nth-child(1),table.sched td:nth-child(1){width:22%}
+  table.sched th:nth-child(2),table.sched td:nth-child(2){width:36%}
+  table.sched th:nth-child(3),table.sched td:nth-child(3){width:42%}
+}
+</style></head><body><div id="content">Loading...</div>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script id="md" type="text/markdown">
+# 📈 미국증시 데일리 리포트
+### 2027년 1월 1일(금) 작성 · 기준일: 12월 31일(목) 현지 정규장
+
+## 주요 지수·자산
+
+| 지표 | 종가 / 레벨 | 등락 |
+| --- | --- | --- |
+| 나스닥 종합 | 24,493.17 | **−0.96%** (−236.65, 고가 24,704.32·저가 24,283.20) |
+| S&P 500 | 7,265.61 | **−0.90%** (−65.83, 고가 7,322.60·저가 7,217.92) |
+| 다우존스 | 49,520.78 | **−0.88%** (−441.73, 고가 49,843.87·저가 49,236.86) |
+| 러셀 2000 | 2,621.44 | **−0.90%** (−23.74, 고가 2,638.35·저가 2,600.33) |
+| 필라델피아 반도체(SOX) | 9,339.92 | **−1.60%** (−151.43, 고가 9,479.74·저가 9,257.60) |
+| SK하이닉스 ADR (SKHY) | \$115.24 | **−0.72%** (−\$0.84) |
+| 코스피200 야간선물 | 확인 불가 (12/31 국내 휴장으로 야간 세션 없음) | - |
+| 미국채 2년물 | 4.98% | **+0.15%p** (시장 기준 +15.0bp) |
+| 미국채 10년물 | 5.21% | **+0.15%p** (시장 기준 +15.0bp) |
+| WTI 유가 | \$80.65 | **+4.51%** (전일 기재 \$77.17 대비 / 시장 기준 2월물 +5.62%, 브렌트 3월물 \$90.15) |
+
+*※ 12/31(목) 현지 정규장 종가 기준, 2026년 마지막 거래일. 트럼프 대통령이 이란 재공습을 검토한다는 보도에 유가가 하루 5~7% 뛰고 미국채 금리가 15bp 급등하자 지수가 나흘 연속 내렸다. S&P500은 7,265.61(−0.90%), 나스닥은 24,493.17(−0.96%), 다우는 49,520.78(−0.88%)로 마감했고, 2026년 연간으로는 S&P500 +6.1%·나스닥 +5.4%·다우 +3.0%로 2022년 이후 가장 작은 상승폭이었다. 10년물은 5.21%로 2001년 이후 처음 5% 위에서 해를 넘겼고, 정제 구리 15% 관세에 구리주는 10% 넘게 올랐다.*
+
+> **오늘의 프레임** — 이란 재공습 검토 보도에 유가·금리 동반 급등, 연말 장 나흘째 하락 · 10년물 5.21%로 '5%대 연말'은 2001년 이후 처음 · 1/1 구리 관세·칩 수출통제법·중국차 금지법 동시 발효와 1/8 고용보고서가 관문
+
+---
+
+## 🗓 시장 요약
+
+**① S&P500 7,265.61(−0.90%)·나스닥 24,493.17(−0.96%)·다우 49,520.78(−0.88%) — 나흘 연속 하락으로 2026년 마감**
+S&P500은 **7,265.61(−65.83, −0.90%)**, 나스닥은 **24,493.17(−236.65, −0.96%)**, 다우는 **49,520.78(−441.73, −0.88%)**로 마감했다. 개장 직후 다우가 230포인트가량 밀렸고 오후 1시 무렵 S&P500이 −1.4%까지 낙폭을 키웠다가 장 막판 일부를 되찾았다. 나스닥100은 **27,264.36(−290.82, −1.06%)**, 러셀2000은 **2,621.44(−23.74, −0.90%)**, VIX는 **17.57(+0.75, +4.46%)**로 장중 19.47까지 올랐다. S&P500은 이번 주에만 약 2.2% 내렸고 네 달 연속 월간 하락으로 2011년 이후 가장 긴 월간 연속 하락을 기록했다. 2026년 연간 수익률은 S&P500 +6.1%, 나스닥 +5.4%, 다우 +3.0%다.
+
+**② 반도체 SOX −1.60% — 마이크론 −2.61%·엔비디아 −1.33%, 금리 급등과 1/1 칩 수출통제법 발효 부담**
+SOX는 **9,339.92(−151.43, −1.60%)**로 사흘 연속 내렸다. 마이크론(MU) **\$680.03(−2.61%)**, 엔비디아(NVDA) **\$134.85(−1.33%)**, 코어위브(CRWV) **\$51.57(−4.18%)**, 블룸에너지(BE) **\$205.54(−2.29%)**, SK하이닉스 ADR **\$115.24(−0.72%)**로 AI 인프라주 전반이 밀렸다. SOX는 2026년 연간 약 31% 올랐지만 4분기에만 약 27% 빠졌고, 엔비디아는 연간 약 28% 하락으로 한 해를 마쳤다.
+
+**③ 구리주 급등 — 정제 구리 15% 관세에 프리포트 +12.49%·허드베이 +13.05%**
+트럼프 대통령이 1월 1일부터 정제 구리 수입에 15% 관세(2028년 30%)를 부과하는 포고문에 서명하자 코멕스 3월물 구리가 장중 10% 넘게 뛰었다. 프리포트맥모란(FCX) **\$56.28(+12.49%)**, 허드베이미네랄스(HBM) **\$20.44(+13.05%)**, 서던코퍼(SCCO) **\$145.92(+4.53%)**가 올랐다. 반면 유가 급등에 유나이티드항공(UAL) **−4.21%**, 제트블루(JBLU) **−13.13%**, 카니발(CCL) **−4.00%** 등 항공·크루즈가 급락했다.
+
+**④ 미국채 — 2년물 4.98%(+15.0bp)·10년물 5.21%(+15.0bp)·30년물 5.59%(+12.0bp)**
+2년물은 **4.98%**로 2024년 5월 이후 최고 수준, 10년물은 **5.21%**로 10월 14일 이후 최고로 올랐다. 30년물은 **5.59%**다. 채권시장은 오후 2시 조기 마감했고, 연간 마감 기준 10년물이 5%를 넘은 것은 2001년 이후 처음이다.
+
+**⑤ WTI \$80.65(+5.62%)·브렌트 \$90.15(+6.91%) — 2021년 이후 최대 연간 상승**
+WTI 2월물은 **\$80.65(+\$4.29, +5.62%)**, 브렌트 3월물은 **\$90.15(+\$5.83, +6.91%)**로 마감했다. 연간으로는 브렌트 약 +48%, WTI 약 +41%로 2021년 이후 가장 큰 상승이다. 달러인덱스는 **107.50(+0.46%)**로 나흘째 올랐고, 비트코인은 **\$49,333(−1.21%)** 안팎이다. 금 종가는 확인 불가다.
+
+**⑥ 🇰🇷 SK하이닉스 ADR \$115.24(−0.72%)·코스피200 야간선물 확인 불가(12/31 국내 휴장)**
+
+SK하이닉스 ADR은 장중 고가 \$116.75(+0.58%)에서 밀려 **\$115.24(−\$0.84, −0.72%)**로 나흘 연속 내렸다. 국내 증시는 12월 31일 연말 휴장, 1월 1일 신정 휴장이라 코스피200 야간선물 세션이 열리지 않았다. 12/30 야간선물 775.00(−1.33%) 이후 쌓인 매파 의사록·유가 급등·금리 급등이 2027년 첫 거래일(1월 4일)에 한꺼번에 반영된다.
+
+---
+
+## 1. 업종별 흐름
+
+**상승 업종·종목**
+- **구리·광산** — 허드베이미네랄스(HBM) +13.05%, 프리포트맥모란(FCX) +12.49%, 서던코퍼(SCCO) +4.53%. 1월 1일 발효되는 정제 구리 15% 관세로 미국 내 구리 가격 프리미엄이 커질 것이라는 기대가 몰렸다.
+- **에너지** — 엑슨모빌(XOM) +1.19%. 이란 재공습 검토 보도에 유가가 5~7% 뛰었지만 정유·메이저는 유가 상승폭에 크게 못 미쳤다.
+- **비트코인 관련주** — 스트래티지(MSTR) +2.55%. 장 초반 +8%대에서 상승폭을 대부분 반납했다.
+
+**하락 업종·종목**
+- **항공·크루즈** — 제트블루(JBLU) −13.13%, 유나이티드항공(UAL) −4.21%, 카니발(CCL) −4.00%, 델타항공(DAL) −3.27%. 연료비 급등 우려가 직격했다.
+- **AI 인프라·반도체** — 코어위브(CRWV) −4.18%, 마이크론(MU) −2.61%, 블룸에너지(BE) −2.29%, 엔비디아(NVDA) −1.33%, 팔란티어(PLTR) −1.12%. 금리 급등과 칩 수출통제법 발효를 앞두고 위험 회피가 강했다.
+- **바이오** — 모더나(MRNA) −1.87%. 올해 약 750% 오른 종목에서 연말 차익 실현이 이어졌다.
+
+**시장의 시선** — 전날 매파 의사록으로 '2027년 추가 인상'이 굳어진 상태에서 유가가 다시 뛰자, 시장은 '에너지발 인플레이션 → 더 많은 인상'이라는 연결고리를 곧바로 가격에 넣었다. 2년물이 15bp나 오른 것은 1월 FOMC 인상 확률뿐 아니라 인상 폭에 대한 우려까지 반영한 것으로 읽힌다. 구리처럼 관세로 미국 내 가격이 오르는 원자재주만 강했고, 연료·금리에 민감한 업종은 모두 밀렸다.
+
+---
+
+## 섹션 2. 이슈 종목 10선 — 언론 최다 보도 순 (등락률 순 아님)
+
+**1. 프리포트맥모란 (FCX) +12.49% — 트럼프, 정제 구리 수입에 1/1부터 15% 관세… 미국 최대 구리 생산자 수혜**
+프리포트맥모란은 \$56.28(+\$6.25, +12.49%)로 마감했고 장중 고가는 \$57.50(+14.93%)이었다. 트럼프 대통령은 무역확장법 232조에 따라 정제 구리 수입에 1월 1일부터 15%, 2028년 1월부터 30% 관세를 매기는 포고문에 서명했고, 광석·정광은 제외했다. 미국 내 정련 구리를 생산하는 프리포트는 코멕스 가격이 런던 기준가보다 높아지는 프리미엄을 그대로 누릴 수 있어 정규장 전부터 11% 넘게 올랐다. 코멕스 3월물 구리는 장중 파운드당 6.03달러로 10% 넘게 뛰어 2025년 7월 이후 최대 상승폭을 기록했다.
+
+**2. 유나이티드항공 (UAL) −4.21% — NYT "트럼프, 이란 대규모 재공습 검토" 보도에 유가 급등, 연료비 부담**
+유나이티드항공은 \$105.31(−\$4.63, −4.21%)로 마감했고 장중 저가는 \$104.20(−5.22%)이었다. 뉴욕타임스가 트럼프 대통령이 호르무즈 해협 선박 공격에 대한 불만 속에 이란 재공습을 검토하고 있다고 보도하자 WTI가 5.62%, 브렌트가 6.91% 급등했다. 항공사 비용에서 연료비 비중이 큰 만큼 유가 상승은 곧바로 이익 전망 하향 요인으로 읽혔다. 델타항공(DAL)도 \$81.71(−3.27%)로 함께 밀렸다.
+
+**3. 제트블루 (JBLU) −13.13% — 유가 급등에 재무 부담 큰 저비용 항공사 급락, 주가 3달러 아래로**
+제트블루는 \$2.91(−\$0.44, −13.13%)로 마감했고 장중 저가는 \$2.88(−14.03%)이었다. 이란 재공습 검토 보도와 이란군의 호르무즈 선박 피격 발표로 브렌트 3월물이 \$90.15까지 오르자 연료비 헤지 여력이 적고 차입이 많은 저비용 항공사가 가장 크게 흔들렸다. 같은 저비용 항공사인 프런티어도 장중 10% 넘게 밀렸다. 제트블루 주가는 이날 3달러 선을 내줬다.
+
+**4. 마이크론 (MU) −2.61% — 금리 급등·칩법 발효 앞두고 메모리주 차익 실현, 연간으로는 S&P500 상위권**
+마이크론은 \$680.03(−\$18.19, −2.61%)로 마감했고 장중 저가는 \$674.70(−3.37%)이었다. 10년물 금리가 15bp 급등해 5.21%에 이르고 1월 1일 중국의 첨단 칩·장비 접근을 더 막는 수출통제현대화법이 발효되면서 고밸류 반도체주에 매물이 나왔다. 상무부의 세부 시행 지침 발표를 앞둔 경계도 컸다. 마이크론과 샌디스크 등 메모리·스토리지주는 올해 약 140% 올라 S&P500 연간 상승률 상위권에 들었지만, 6월 고점 때는 약 450%까지 올랐었다. 마이크론은 이번 주에만 월요일 −4.54%를 포함해 나흘 연속 내렸다.
+
+**5. 엔비디아 (NVDA) −1.33% — 1/1 수출통제현대화법 발효, 2026년 연간 약 28% 하락으로 시가총액 4위 마감**
+엔비디아는 \$134.85(−\$1.82, −1.33%)로 마감했고 장중 저가는 \$133.91(−2.02%)이었다. 1월 1일 서명·거부 없이 발효되는 수출통제현대화법(S. 6088)이 블랙웰급 칩의 중국 판매를 규제하면서 칩주 전반이 약했다. 엔비디아는 4분기에만 약 41% 빠지며 2026년을 약 28% 하락으로 마쳤고, 미국 시가총액 1위 자리를 내준 채 4위로 내려앉았다. 전날 오라클·브로드컴 맞춤형 칩 금융 보도에 이어 이틀 연속 하락이다.
+
+**6. 코어위브 (CRWV) −4.18% — 위험회피 장세에 AI 데이터센터 임대주 매도, 금리 급등에 차입 부담 부각**
+코어위브는 \$51.57(−\$2.25, −4.18%)로 마감했고 장중 저가는 \$50.95(−5.33%)였다. 2년물이 4.98%로 2024년 5월 이후 최고로 오르자 데이터센터 구축을 대규모 차입에 의존하는 '네오클라우드' 사업 모델이 다시 부담으로 읽혔다. 데이터센터 전력 관련주인 블룸에너지(BE)도 \$205.54(−2.29%)로 함께 밀렸다. 전날 연준 의사록 발표로 2027년 추가 인상 전망이 굳어진 데 이어 유가까지 뛰면서, 연말 마지막 거래일 AI 테마 전반에서 포지션 정리가 이어졌다.
+
+**7. 허드베이미네랄스 (HBM) +13.05% — 구리 15% 관세 수혜, 미국·캐나다 구리 광산주 동반 급등**
+허드베이미네랄스는 \$20.44(+\$2.36, +13.05%)로 마감했고 장중 고가는 \$20.53(+13.55%)이었다. 정제 구리 15% 관세 발표 뒤 코멕스 구리 가격이 장중 약 10% 뛰자 북미에 구리 광산을 둔 중견 광산주에 매수가 몰렸다. 아이반호일렉트릭이 장중 18% 넘게, 테크리소시스가 장전 6% 오르는 등 업종 전반이 강했다. 다만 ING의 에바 만테이 원자재 전략가는 미국 내 재고가 많아 관세 15%가 곧바로 15%의 가격 상승으로 이어지지는 않을 수 있다고 지적했다.
+
+**8. 서던코퍼 (SCCO) +4.53% — 구리 관세에 장중 +8.46%, 런던 구리도 한때 9% 급등**
+서던코퍼는 \$145.92(+\$6.32, +4.53%)로 마감했고 장중 고가는 \$151.41(+8.46%)이었다. 정제 구리 관세 발표 직후 런던금속거래소 3개월물 구리가 한때 9% 뛰었다가 2.6% 안팎으로 상승폭을 줄였고, 서던코퍼도 장 초반 상승분의 절반가량을 반납했다. 페루·멕시코 광산 비중이 큰 서던코퍼는 미국 내 정련 설비를 가진 프리포트보다 관세 수혜가 간접적이라는 평가가 상승폭 차이로 나타났다. 관세율은 2028년 1월 30%로 오른다.
+
+**9. 카니발 (CCL) −4.00% — 유가 급등에 크루즈주 동반 급락, 노르웨이지안 장중 −5%대**
+카니발은 \$29.02(−\$1.21, −4.00%)로 마감했고 장중 저가는 \$28.58(−5.47%)이었다. 이란군이 호르무즈 해협 인근에서 선박 7척이 기뢰에 맞았다고 발표하고, 합동해상정보센터가 12월 한 달 해협에서 공격받은 선박을 22척으로 집계하는 등 중동 해상 위험이 커지면서 유가가 급등했다. 연료비 비중이 큰 크루즈 업종에서 노르웨이지안크루즈라인이 장중 5% 넘게 빠지는 등 매도가 이어졌다. 크루즈주는 이번 주 쿠바 사태 때부터 변동성이 커진 상태다.
+
+**10. 엑슨모빌 (XOM) +1.19% — 이란 재공습 검토에 유가 5~7% 급등, 에너지주는 상승폭 제한**
+엑슨모빌은 \$163.73(+\$1.92, +1.19%)로 장중 고가에 마감했다. 브렌트가 \$90.15(+6.91%), WTI가 \$80.65(+5.62%)로 뛰었지만 엑슨은 장전 약 2% 오른 뒤 상승폭을 줄였고, 에너지 업종 ETF도 장중 소폭 하락하는 등 유가 대비 반응이 약했다. 백악관이 이란 공습 결정을 공식 발표하지 않았다는 점에서 시장이 유가 급등의 지속성을 의심한 결과로 풀이된다. 국제유가는 2026년 연간 브렌트 약 48%, WTI 약 41% 올라 2021년 이후 가장 큰 연간 상승을 기록했다.
+
+---
+
+## 3. 구루·기관 코멘트
+
+**증권사 리포트**
+- **윌리엄블레어(팔란티어)** — 국방부 메이븐 계약의 연환산 매출이 11억 달러로 158% 늘었고 2027년에 다시 두 배 가까이 커질 수 있다고 봤다. 팔란티어(PLTR)는 수요일 사상 최고가를 찍은 뒤 이날 \$210.54(−1.12%)로 쉬어갔다.
+- **ING(구리)** — 에바 만테이 전략가는 미국 내 구리 재고가 많아 15% 관세가 같은 폭의 미국 가격 상승으로 이어지지는 않을 수 있다고 분석했다.
+
+**구루·시장 코멘트**
+- **댄 나일스(나일스 인베스트먼트)** — 2027년 전략으로 3개월 단기국채 비중을 두고 알파벳·애플·아마존 등 네 종목을 사라고 권했다. 현금 수익률이 높은 만큼 현금도 좋은 선택이라는 설명이다.
+- **케빈 해싯 국가경제위원장** — 국가안보국이 기업들에 양자내성 암호 전환을 서두르라고 촉구한 가운데, 최근 사이버 위험은 오히려 낮아졌다고 말했다.
+
+---
+
+## 4. 일정·관전 포인트
+
+| 일시(KST) | 이벤트 | 관전 포인트 |
+| --- | --- | --- |
+| 2027-01-01(현지) | 미국 증시 신정 휴장·국내 증시 신정 휴장 | 12/31 유가·금리 급등은 1/4 국내 첫 거래일에 반영 |
+| 2027-01-01(현지) | 수출통제현대화법(S. 6088) 무서명 발효·정제 구리 15% 관세 발효·커넥티드카 보안법(중국차 금지) 시행 | AI 칩·반도체, 전선·구리, 자동차·부품 |
+| 2027-01-02(현지)까지 | 칩 장비법(H.R. 6207)·이란 탄도미사일 제재법(H.R. 2709) 서명·거부 기한 | 반도체 장비, 방산 |
+| 2027-01-03(현지) | 제120대 의회 개원 — 민주당 상·하원 다수당 | 이란·쿠바 군사행동·관세 견제 |
+| 2027-01-04(월, KST) | 2027년 국내 증시 첫 거래일 | 12/30 야간선물 775.00(−1.33%) 이후 SOX −1.60%·10년물 +15bp 누적 |
+| 2027-01-04(현지) | 아이온큐 S&P 미드캡 400 편입 | 양자컴퓨팅 |
+| 2027-01-05(현지) | USTR 301조 '구조적 과잉생산' 14개국(한국 포함) 공청회 신청 마감·앤트로픽 상장 보호예수 일부 해제(최대 3억300만 주) | 대미 수출주 전반, AI 수급 |
+| 2027-01-06(현지) | 배터리 232조 국가안보 조사 의견 마감 | 2차전지 |
+| 2027-01-08·01-13(현지) | 12월 고용보고서·12월 CPI | 1월 FOMC 전 마지막 핵심 지표 — 유가 반등이 물가에 다시 실리는지 |
+| 2027-01-26~27(현지) | FOMC | 의사록상 '거의 모두 추가 인상' — 25bp가 기본, 50bp 가능성 점검 |
+
+### 🇰🇷 한국 관전 포인트
+- **지수 — 1/4 첫 거래일에 사흘치 충격이 한꺼번에.** 12/30 야간선물 775.00(−1.33%) 이후 미국은 S&P500 −0.90%, SOX −1.60%, 10년물 +15bp, 유가 +5~7%가 더해졌다.
+- **반도체 — SK하이닉스 ADR −0.72%·마이크론 −2.61%.** 1/1 수출통제현대화법 발효로 중국 매출 비중이 있는 장비·소재주는 규정 세부 내용 확인이 필요하다.
+- **전선·비철 — 미국 정제 구리 15% 관세.** 미국 내 구리 가격이 오르면 미국 현지 생산 설비를 가진 전선 업체에는 판가 전가 여지가, 구리 원재료를 수입하는 업체에는 원가 부담이 생긴다.
+- **자동차 — 커넥티드카 보안법(중국차 금지) 서명.** 중국 업체의 미국 진입이 2042년까지 막혀 현대차·기아 등 한국 완성차에는 경쟁 완화 요인이다.
+- **정유·항공 — 유가 \$80 회복.** 정유주에는 재고평가 이익, 항공주에는 연료비 부담이다.
+
+## 🏛 매크로·정책 브리핑 — 지표·연준·워싱턴
+
+**📊 매크로 계기판**
+
+| 지표 | 값 | 변화 | 읽는 법 |
+| --- | --- | --- | --- |
+| 미국채 10년물 | 5.21% | +15.0bp | 10/14 이후 최고, 2001년 이후 첫 '5%대 연말' |
+| 미국채 2년물 | 4.98% | +15.0bp | 2024년 5월 이후 최고권, 인상 폭 우려까지 반영 |
+| 달러인덱스 | 107.50 | +0.46% | 나흘째 상승, 금리 상승과 동행 |
+| WTI | \$80.65 | +5.62% | 2월물, 이란 재공습 검토 보도 |
+| 금 | 확인 불가 | - | 근월물 데이터 조회 실패 |
+| 비트코인 | \$49,333 | −1.21% | 장중 5만 달러 위에서 밀림 |
+| VIX | 17.57 | +4.46% | 장중 19.47까지 올랐다가 20 아래 마감 |
+
+→ 금리·유가·달러가 함께 뛰었다 — 시장이 '에너지발 인플레이션 → 연준 추가 인상'을 다시 가격에 넣었다는 신호다.
+
+**① 경제지표**
+- **주간 신규 실업수당 청구 — 188K (예상 190K·이전 182K, 182K로 상향 수정)**: 크리스마스 주간에 6,000건 늘었지만 예상보다 적었고 4주 평균은 186,250건이다. 계속 청구는 1,637K로 1,000건 줄었다. 다만 일부 주의 실업보험 시스템이 사이버 공격을 받아 미시시피는 여러 주째 0건을 보고하는 등 수치 왜곡이 있다 → 해고가 여전히 적다는 신호로 읽혀 금리 하락 재료가 되지 못했다.
+- **모기지 금리(프레디맥 30년 고정) — 7.25%**: 전주 7.21%, 1년 전 6.15%에서 올랐다 → 주택 관련주 부담. 다음 핵심은 1월 8일 12월 고용보고서와 1월 13일 12월 CPI.
+
+**② 연준·금리 경로**
+- **의사록 하루 뒤 금리 급등** — 전날 의사록에서 "거의 모든 참석자"가 추가 인상을 예상했고, 12월 점도표상 18명 중 17명이 2027년 최소 50bp 인상을 내다봤다. 이날 유가 급등이 겹치며 2년물이 15bp 뛰었다 → 1월 FOMC 25bp 인상은 기본, 50bp 논의 가능성이 남았다.
+- **미셸 보먼 연준 부의장(감독 담당)** — 인플레이션이 너무 높다면서도 에너지 가격 하락이나 AI 투자 둔화가 있으면 견해를 바꿀 수 있다고 했다. 유가가 다시 오르면서 이 조건과는 반대 방향으로 가고 있다.
+- **국채 입찰** — 이번 주 2년물(낙찰 4.864%·응찰 2.47)·5년물(4.888%·2.26)·7년물(4.985%·2.30) 모두 응찰률이 직전보다 낮았다. 이날 입찰은 없었고 채권시장은 오후 2시 조기 마감했다.
+- **연준 공식 발표** — 특이사항 없음.
+
+**③ 백악관·행정부**
+- **이란 재공습 검토** — 뉴욕타임스는 트럼프 대통령이 마러라고에서 안보 참모들과 이란 대규모 재공습을 논의했다고 보도했다. 아바스 아락치 이란 외무장관은 "우리를 위협하지 말라"며 전쟁 준비가 돼 있다고 했다 → 유가·방산 상승, 항공·크루즈 하락.
+- **정제 구리 15% 관세(232조 포고문)** — 1월 1일부터 15%, 2028년 30%, 광석·정광 제외. 백악관은 미국 구리 정련 산업 보호를 국가안보 이유로 들었다 → 구리 광산주 급등, 전선·제조업 원가 부담.
+- **소말리아 송금 금지 행정명령·AGOA 포고문** — 소말리아로의 송금을 금지하는 행정명령과 아프리카성장기회법(AGOA) 관련 포고문에 서명했다 → 시장 영향 제한적.
+- **법안 서명** — 12월 30일 7건에 이어 31일 65건 서명이 공개됐다.
+
+**④ 의회·입법·규제**
+- **H.R. 8730(커넥티드카 보안법) — 대통령 서명, 법률 확정** — 중국·러시아·이란·북한 연계 차량의 수입·제조·판매를 2042년까지 금지, 소프트웨어는 2027년형부터·하드웨어는 2030년부터 적용 → 자동차·부품(한국 완성차 경쟁 완화).
+- **S. 6088(수출통제현대화법) — 1/1 무서명 발효** → AI 칩·반도체 장비.
+- **H.R. 6207(칩 장비법)·H.R. 2709(이란 탄도미사일 제재법) — 대통령 송부(12/22) → 1/2 서명·거부 기한** → 반도체 장비·방산.
+- **칼시 법정모독 결정** — 워싱턴주 법원이 도박법 가처분을 어긴 예측시장 칼시에 법정모독을 인정했다. 예측시장 운영사가 주 도박법 집행으로 제재받은 첫 사례다 → 예측시장·온라인 베팅 규제 위험.
+
+**⑤ 지정학·원자재**
+- 브렌트는 \$90.15(+6.91%), WTI는 \$80.65(+5.62%)로 뛰었다. 이란군은 호르무즈 해협 인근에서 선박 7척이 기뢰에 맞았다고 주장했고, 합동해상정보센터는 12월 한 달 해협에서 공격받은 선박을 22척으로 집계했다. 예멘 후티 반군의 사우디 공격도 거론된다 → 유가 하단이 높아졌고, 공습 결정 여부가 다음 변수다. 코멕스 구리는 관세로 장중 10% 넘게 올랐다.
+
+**⑥ 월가의 시선**
+- **연준 전망** — 연준 위원 18명 중 17명이 2027년 최소 50bp 인상을 예상하는 가운데, 시장은 이날 2년물 급등으로 '두 번 이상' 쪽에 무게를 더했다.
+- **댄 나일스(나일스 인베스트먼트)** — 3개월 단기국채와 알파벳·애플·아마존 등 소수 대형주 조합을 2027년 전략으로 제시했다.
+- **연말 수급** — S&P500은 네 달 연속 월간 하락으로 2011년 이후 최장 기록을 세웠고, 2026년 연간 상승폭은 2022년 이후 가장 작다. 얇은 연말 거래에 움직임이 과장됐을 수 있다.
+
+**🧭 한 줄 결론**
+- 의사록이 '추가 인상'을 굳힌 다음 날 유가가 다시 뛰면서 금리 5%대가 연초 기본값이 됐다. AI·반도체의 방향은 이란 공습 결정과 1월 8일 고용보고서, 1월 13일 CPI가 가를 가능성이 크다.
+
+---
+
+## 🗓 정책 D-day 보드 — 미국 정책 → 한국 섹터
+
+| 날짜(미국) | D-day | 이벤트·단계 | 한국 영향 섹터(대표 종목) | 방향 |
+| --- | --- | --- | --- | --- |
+| 12/30 | D+1 | H.R. 8730 커넥티드카 보안법(중국차 2042년까지 금지) 대통령 서명 | 자동차·부품(현대차·기아·현대모비스·HL만도) | ▲ |
+| 12/30 | D+1 | H.R. 2480 반도체 공급망 보안법·H.J.Res. 210(선박 배출규정 무효) 대통령 서명 | 반도체(삼성전자·SK하이닉스)·조선(HD한국조선해양·한화오션) | ◆ |
+| 2027-01-01 | D-1 | 수출통제현대화법(S. 6088) 서명·거부 기한 경과 → 무서명 발효 | 반도체(삼성전자·SK하이닉스·한미반도체) | ▼ |
+| 2027-01-01 | D-1 | 정제 구리 232조 관세 15% 발효(2028년 30%) | 전선·비철(LS·대한전선·풍산) | ◆ |
+| 2027-01-02 | D-2 | 칩 장비법(H.R. 6207) 대통령 서명·거부 기한 | 반도체(삼성전자·SK하이닉스·한미반도체) | ◆ |
+| 2027-01-02 | D-2 | 이란 탄도미사일 제재법(H.R. 2709) 대통령 서명·거부 기한 | 방산(한화에어로스페이스·LIG넥스원·현대로템·한국항공우주) | ▲ |
+| 2027-01-05 | D-5 | USTR 301조 '구조적 과잉생산' 14개국(한국 포함) 공청회 신청 마감 | 통상(자동차·철강·반도체 등 대미 수출주) | ▼ |
+| 2027-01-06 | D-6 | 배터리 232조 국가안보 조사 의견 마감 | 2차전지(LG에너지솔루션·삼성SDI·SK이노베이션·에코프로비엠·포스코퓨처엠) | ▼ |
+| 2027-01-19 | D-19 | LNG 시설 파이프라인 안전 개정안 의견 마감(연장) | LNG·강관(한국가스공사·세아제강지주·휴스틸·동성화인텍) | ◆ |
+| 2027-01-20 | D-20 | 원자로 시험 개혁 관련 방사선 보호 규정 의견 마감 | 원전(두산에너빌리티·한전기술·한전KPS·비에이치아이) | ▲ |
+
+**🔔 새 단계**
+- H.R. 8730 커넥티드카 보안법 → 대통령 서명·법률 확정(12/30) → 자동차·부품(▲, 다만 서명일 반응은 과거 미미).
+- H.R. 2709 이란 탄도미사일 제재법 → 양원 통과 등록본 게시·서명 대기(1/2 기한) → 방산(▲, 이란 재공습 검토와 맞물림).
+- 정제 구리 232조 포고문 → 서명·1/1 발효 → 전선·비철(◆, 미국 현지 생산 여부에 따라 엇갈림).
+
+**📌 대응 메모** — 2018~2026년 34개 사례 검증에서 한국 섹터 반응은 법안 첫 공식 문서·본회의 표결 단계에서 컸고 서명일 반응은 미미했다(신호 다음 날 시가 진입 시 20거래일 평균 +4.5%, 적중 71%). 이번 주 서명된 법안보다 1월 1일 S. 6088 발효 뒤 중국 대응과 1월 5일 USTR 301조 일정이 다음 변수다. 투자 권유 아님.
+
+<!-- mkt-block -->
+
+**시장 체력·수급 (자동 계산)**
+
+| | 지표 | 판단 | 값·근거 |
+|---|---|---|---|
+| 🇺🇸 | 미국 시장 체력 | **보통** | 51/100 (5일 -10) (CNN 공포·탐욕 7요소 복제 + VIX 기간구조·CFTC) · 12-31 |
+| 🌏 | 이머징 외국인 자금 | **보통** | 종합 z +0.2 · 한국 -0.7 · 대만 -0.1 · 브라질 -7.6 · 인도 +0.5 · 12-31 (추세추종 성격) |
+| 📅 | 최근 거래일 장세 | **상승 우위** | 코스피 -1.2% (5일 +0.1%) · 상승 1,647·하락 732종목 · 외국인 현물(코스피) -2,431억 · 5일 -5,092억 · 외국인 선물 -5,336계약 · 5일 -2,851 · 12-30 |
+| 🇰🇷 | 한국 시장 체력 | **보통** | 54/100 (5일 +4) · 12-30 |
+|  | 외국인 코스피200 선물 | **중립** | 5일 -2,851계약 · 20일 +14,575 · 미결제 5일 +0.1% · 12-30 (같은 날 지수와 함께 움직이는 동행 지표) |
+|  | 개인 자금 심리 | **중립** | 50/100 (예탁금·CMA·주식형 펀드·신용·해외파생) · 12-30 |
+|  | 실탄 반등 지표 | **보통** | 93/200 = 대기자금 백분위 25 + (100 − 장기 체력 31) · 12-30 (높을수록 이후 60일 코스피에 우호적 — 2023~ 검증 통과, 근거 중간) |
+| 🧭 | 장세 판정 v0.2 | **하락·변동성 보통** | 선물 무포지션 · 옵션: 추세 쪽 방향 위험 — 매도는 날개 넓게 · 12-30 |
+
+*점수는 판단을 돕는 계기판(지표별 3년 백분위 평균, 0=매우약함~100=매우강함)이며 단독 매매 신호가 아님. 시장 체력은 125일 추세·200일선·52주 신고/신저가·20일 등락 같은 중장기 지표라 하루 이틀 급반등에는 천천히 따라옴 — 그날 흐름은 맨 윗줄. 자세히: 주도주 대시보드 ⑮ 장세 지표.*
+
+<!-- /mkt-block -->
+
+
+---
+
+## 5. 출처
+
+**시장 마감·매크로·종목**
+- [Invezz — Dow Jones closes 447 points lower as Wall Street ends volatile 2026 on a low note](https://invezz.com/news/2026/12/31/dow-jones-closes-447-points-lower-as-wall-street-ends-volatile-2026-on-a-low-note/)
+- [TipRanks — U.S. Stocks Close Lower While Oil Surges and Treasury Yields Hit a 25-Year Milestone](https://www.tipranks.com/news/u-s-stocks-close-lower-as-oil-surges-and-treasury-yields-hit-a-25-year-milestone)
+- [Yahoo Finance — Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html)
+- [AP — Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026](https://krcgtv.com/news/nation-world/markets-dip-oil-prices-soar-and-treasury-yields-rise-to-close-out-a-turbulent-2026)
+- [Stock Titan — Stock Market Today Live, December 31, 2026](https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026)
+- [Motley Fool — Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain](https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/?.tsrc=rss)
+- [CNBC — Stocks making the biggest moves Thursday](https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html)
+- [CNBC — Wall Street's last test of 2026](https://cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html)
+- [CNBC — Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes](https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html)
+- [CNBC — Iran warns it is ready for return to war as Trump said to mull resuming strikes](https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html)
+- [CNBC — Copper prices jump the most since July 2025 after Trump's 15% tariff](https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html)
+- [White House — Fact Sheet: Protecting the American Copper Refining Industry](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/)
+- [White House — Ending Money Transfers to Somalia](https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-u-s-national-security-by-ending-money-transfers-to-somalia/)
+- [White House — President Trump Signed 7 Congressional Bills Into Law](https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/)
+- [CNBC — Trump signs legislation to ban Chinese cars through at least 2042](https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html)
+- [Reuters(WHBL) — US weekly jobless claims edge up from cyber-attack induced lows](https://whbl.com/2026/12/31/us-weekly-jobless-claims-edged-up-last-week/)
+- [MLQ — US jobless claims rise 6,000 to 188,000 in Christmas week](https://mlq.ai/news/us-jobless-claims-rise-6000-to-188000-in-christmas-week/)
+- [CNBC — Kalshi held in contempt for violating Washington state gambling law injunction](https://www.cnbc.com/2026/12/31/kalshi-held-in-contempt-for-violating-washington-state-gambling-law.html)
+- [CNBC — Investor Dan Niles likes these four stocks in 2027 — and cash](https://www.cnbc.com/2026/12/31/investor-dan-niles-likes-these-stocks-in-2027-and-cash-heres-why.html)
+- [CNBC — Hassett says cyber risks have dropped even as NSA urges faster security upgrades](https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html)
+- [congress.gov — S. 6088 Export Controls Modernization Act of 2026](https://www.congress.gov/bill/119th-congress/senate-bill/6088)
+- 데이터: 미국 지수는 PC 조회 스크립트(idx_close.py, 네이버 증권·야후 파이낸스 교차확인, 01-01 06:21 확인) 값 — S&P500 7,265.61(−65.83, −0.90%), 나스닥 24,493.17(−236.65, −0.96%), 다우 49,520.78(−441.73, −0.88%), 나스닥100 27,264.36(−1.06%), SOX 9,339.92(−1.60%), VIX 17.57(단일 소스), 러셀2000 2,621.44(단일 소스, −23.74·−0.90%). 2026년 연간 수익률은 2025년 말 종가(S&P500 6,845.50·나스닥 23,241.99·다우 48,063.29) 대비 계산. 금리·유가는 rate_close.py(01-01 06:21 확인) 값 — 2년물 4.98%(+15.0bp)·10년물 5.21%(+15.0bp)·30년물 5.59%(+12.0bp)이며 표의 %p 등락은 직전 평일 리포트 기재치(2년물 4.83%, 10년물 5.06%) 대비. WTI 2월물 \$80.65(+5.62%, 01-20 만기)와 브렌트 3월물 \$90.15(+6.91%, 01-29 만기)는 CNBC·야후 개별 계약 교차확인 값이며, 표의 WTI 등락은 직전 평일 기재 \$77.17 대비 +4.51%. 달러인덱스·비트코인은 us_macro.py(야후) 참고값, 금은 조회 실패. 국채 입찰은 TreasuryDirect 기준. 종목 종가는 us_close.py(네이버 증권 1순위·야후 교차확인). 코스피200 야간선물은 k200_night.py(LS) 조회 결과 12/31 국내 휴장으로 새 세션이 없어(STALE) 확인 불가. 정책 일정은 policy_watch.py(congress.gov·연방관보·USTR) 기준이다. 업종 등락은 장중 집계, 기업 발표·발언은 언론 보도 기준이다. 직전 종가 체인 `US_Market_Report_2026-12-31.md`.
+
+---
+
+*본 리포트는 공개된 시장 데이터와 언론 보도를 정리한 정보 제공 목적의 자료이며, 특정 종목의 매수·매도를 권유하지 않습니다. 투자 판단과 책임은 투자자 본인에게 있습니다.*
+
+</script>
+<script>document.getElementById('content').innerHTML=marked.parse(document.getElementById('md').textContent.replace(/(^|[^~\\])~(?!~)/g,'$1\\~').replace(/\*\*(?=\S)([^*\n]*?\S)\*\*/g,'<strong>$1</strong>'));
+[].forEach.call(document.querySelectorAll('#content p,#content li'),function(e){var n=e.firstChild;while(n&&n.nodeType==3&&!n.textContent.trim())n=n.nextSibling;if(n&&n.nodeName=='STRONG'){var k=/^\s*([\u2460-\u2473\u2776-\u277F\u24F5-\u24FE]|\d{1,2}\.\s)/.test(n.textContent)?'num':(e.nodeName=='LI'||e.parentNode.nodeName=='LI')?'key':'sub';n.className+=' lead '+k;}});
+document.querySelectorAll('#content table').forEach(function(t){var h=t.querySelector('tr');if(!h)return;var c0=h.cells[0].textContent,n=h.cells.length;if(/^\s*\uC9C0\uD45C\s*$/.test(c0)&&n==4){t.className='dash';}else if(/^\s*\uB0A0\uC9DC/.test(c0)&&n==5){t.className='pol';[].forEach.call(t.rows,function(r){r.cells[0].innerHTML=r.cells[0].innerHTML.replace(/~/g,'~<wbr>');});}else if(/^\s*\uC885\uBAA9/.test(c0)&&n==6){t.className='earn';}else if(/^\s*(\uC77C\uC2DC|\uB0A0\uC9DC)/.test(c0)&&n==3){t.className='sched';}else if(n>=5){t.className='wide';}});</script>
+</body></html>
